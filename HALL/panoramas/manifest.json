@@ -1,0 +1,7009 @@
+{
+ "schema": "grimes-captured-panoramas/1",
+ "building": "grimes",
+ "level": "ALL",
+ "captureDate": "2026-11-29-x5-hall-dense",
+ "exportedStations": 257,
+ "defaultStation": "001_f002772",
+ "status": "published",
+ "alignment": "provisional, not surveyed",
+ "frame": "BIM viewer world, Y-up metres (Cupix-free placement, scripts/raw360_bim.py place); registration.json is the identity.",
+ "projection": "equirectangular",
+ "levels": {
+  "stairs": 111,
+  "L1": 146
+ },
+ "source": {
+  "kind": "raw-insv-local-sfm-cupix-free",
+  "placements": [
+   {
+    "tag": "001",
+    "summary": {
+     "keyframes": 258,
+     "placed": 257,
+     "levels": {
+      "L1": 146,
+      "L2": 0,
+      "L3": 0,
+      "stairs": 111
+     },
+     "submodelsPlaced": 1,
+     "submodelsNotPlaced": []
+    },
+    "thresholds": {
+     "minFrames": 6,
+     "maxHeldOutMedian": 0.3,
+     "minHeldOutWithin025": 0.45,
+     "cameraHeightRange": [
+      1.55,
+      2.45
+     ],
+     "maxCameraHeightIQR": 0.4,
+     "maxStationsInWallsFraction": 0.15,
+     "maxScaleChange": 0.12,
+     "ambiguityRatio": 1.15,
+     "ambiguityDistance": 2.0,
+     "ambiguityYaw": 10.0,
+     "maxSeedShift": 2.0,
+     "maxSeedYawChange": 6.0,
+     "minModelFree": 0.45,
+     "minSegmentFree": 0.35,
+     "segmentFreeRatio": 0.5,
+     "maxFlaggedFraction": 0.4
+    }
+   }
+  ]
+ },
+ "extentMetres": [
+  14.6,
+  1.6,
+  14.1
+ ],
+ "stations": [
+  {
+   "id": "001_f001692",
+   "file": "001_f001692.jpg",
+   "video": "001",
+   "sourceFrame": 1692,
+   "position": [
+    -19.52024813643465,
+    6.401354081624055,
+    -7.076481265105197
+   ],
+   "e57Quaternion": [
+    -0.03718142965118375,
+    -0.02238167085497889,
+    0.9726883176987272,
+    0.22802201365493968
+   ],
+   "sha256": "ad612ee16183b95c40ef26433c94d5b4a5a4648dff4dde0008a8d23dab8cb1dc",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9131834578447577,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "b8d0c7bf4f6958fd3e1b533cf4485f62966690311b9947b588b9982e16a0e270"
+  },
+  {
+   "id": "001_f001704",
+   "file": "001_f001704.jpg",
+   "video": "001",
+   "sourceFrame": 1704,
+   "position": [
+    -19.603333382574835,
+    6.3948288982264065,
+    -7.035158840665897
+   ],
+   "e57Quaternion": [
+    -0.043425384108472485,
+    -0.021121998227005855,
+    0.9952755250560481,
+    0.08423019904011717
+   ],
+   "sha256": "73fa5ffa0caa7ded0a8543cff3c625995b7f590d1225b33c74b2e4872a4da41a",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9066582744471097,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "f9bf7fce9047ef212a45e8ff924a2f495c7ee0330d80b33298a15443123d8c46"
+  },
+  {
+   "id": "001_f001716",
+   "file": "001_f001716.jpg",
+   "video": "001",
+   "sourceFrame": 1716,
+   "position": [
+    -19.655881711237157,
+    6.392795969594939,
+    -7.048749269085172
+   ],
+   "e57Quaternion": [
+    -0.0005409302785692058,
+    0.03039036162847035,
+    -0.9887169729246829,
+    0.14667951719710748
+   ],
+   "sha256": "6e8051c59166d3a6fbbf922818cc9aff2a5a8dff805a96c8dad49db3db950697",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9046253458156421,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "9ba2c9d25367353ea2255de18afb6012f5d9459f708e6f32432ebdbe74932bd9"
+  },
+  {
+   "id": "001_f001728",
+   "file": "001_f001728.jpg",
+   "video": "001",
+   "sourceFrame": 1728,
+   "position": [
+    -19.779432322092998,
+    6.400208587799413,
+    -7.153861066144866
+   ],
+   "e57Quaternion": [
+    0.010259480176517375,
+    0.024845953386084887,
+    -0.9427071915678682,
+    0.33253657337662407
+   ],
+   "sha256": "12553d7250ea40c526263c75e810b9b32b5f7b6c1a8c2d972bf30ae14a972093",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.912037964020116,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "b8f21684d4f684dff958c4724614ae5f619ca563685e95a05a32e166037deaf7"
+  },
+  {
+   "id": "001_f001740",
+   "file": "001_f001740.jpg",
+   "video": "001",
+   "sourceFrame": 1740,
+   "position": [
+    -19.89713392914882,
+    6.418875046952619,
+    -7.255991850087739
+   ],
+   "e57Quaternion": [
+    0.02890954481230639,
+    0.057926135837178976,
+    -0.867879372291048,
+    0.49253852251109714
+   ],
+   "sha256": "3634655cd4e2707dea61a7a11fc885d7194b20b1f7e7980e727d5833aa18c411",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9307044231733217,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "f43d66730cb808d41720087c1183970b6b001b513a0536521691d40439c400e6"
+  },
+  {
+   "id": "001_f001752",
+   "file": "001_f001752.jpg",
+   "video": "001",
+   "sourceFrame": 1752,
+   "position": [
+    -19.94868224262726,
+    6.42542576456341,
+    -7.38999133935845
+   ],
+   "e57Quaternion": [
+    0.007015972508077699,
+    0.039112985208312794,
+    -0.735580265781452,
+    0.6762711165728942
+   ],
+   "sha256": "52f6be19684716a8e1742df54c91ea6d7610f4db9c12a60d369bb3b45421e2de",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9372551407841128,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "ed43762765e933c715e427893422592c1924f5d147a9c3ca1ad2eecc70b6a727"
+  },
+  {
+   "id": "001_f001764",
+   "file": "001_f001764.jpg",
+   "video": "001",
+   "sourceFrame": 1764,
+   "position": [
+    -20.015428119148297,
+    6.424143027727994,
+    -7.391473080406533
+   ],
+   "e57Quaternion": [
+    -0.007436930155570302,
+    0.0486124435627339,
+    -0.4081525355939821,
+    0.9115881910648713
+   ],
+   "sha256": "6d84171a8cfae56e65c19e5bab05142126f9bb0f85ecdd6cfd3b9e35ae1709fb",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9359724039486972,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "a5b45c5228fbb71d3a847f40951b58ee3d45a911075e4e7b487fc641cd1ba93a"
+  },
+  {
+   "id": "001_f001776",
+   "file": "001_f001776.jpg",
+   "video": "001",
+   "sourceFrame": 1776,
+   "position": [
+    -20.167982394873455,
+    6.424908192120438,
+    -7.333729342485572
+   ],
+   "e57Quaternion": [
+    -0.02329441697737822,
+    0.04384640032859368,
+    -0.21572083557102217,
+    0.975191973109115
+   ],
+   "sha256": "034e3f64ed4c4248460ae6606a4b69e9ca328146d62ebc3333a4811bab2d4698",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9367375683411412,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "d84b2ee008445d002d9a215bf68dfac0d49150f2a9a4c6c4136640b5b3988b44"
+  },
+  {
+   "id": "001_f001788",
+   "file": "001_f001788.jpg",
+   "video": "001",
+   "sourceFrame": 1788,
+   "position": [
+    -20.337482696547937,
+    6.4282440518221176,
+    -7.295219035348452
+   ],
+   "e57Quaternion": [
+    -0.029446483523564954,
+    0.08106553688317779,
+    -0.13649062092461636,
+    0.98687972607484
+   ],
+   "sha256": "5115bcb3f25b9c635d9c14527192deaf698bdf6b4065cab55e2a72517e8423b1",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9400734280428207,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "7f2ba4699981beaa044d657ea39497a541e42265fdd62b24985f25e264917fe2"
+  },
+  {
+   "id": "001_f001800",
+   "file": "001_f001800.jpg",
+   "video": "001",
+   "sourceFrame": 1800,
+   "position": [
+    -20.64809834090657,
+    6.4006037602431025,
+    -7.309253862915198
+   ],
+   "e57Quaternion": [
+    -0.03431399414982089,
+    0.0483440198501912,
+    -0.10269767804195706,
+    0.992944405530844
+   ],
+   "sha256": "7ca3b3af01e3457337b2190fa986dd7758781adc2d7c2fd0af5b61ae12f6d67e",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9124331364638056,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "9f5af27ba60ee247aa3dce51bcc36cd15f73dce79b40471abb50c8f5bebac698"
+  },
+  {
+   "id": "001_f001812",
+   "file": "001_f001812.jpg",
+   "video": "001",
+   "sourceFrame": 1812,
+   "position": [
+    -20.927828949547965,
+    6.420124472006364,
+    -7.281735039403691
+   ],
+   "e57Quaternion": [
+    -0.017992092439382927,
+    0.06197188619335783,
+    -0.03208729501978232,
+    0.9973997069528363
+   ],
+   "sha256": "e154ab36d5b35f80f90049bfa0ef905f1724cd19d1b0739313639885464576fb",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9319538482270673,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "b965a237bb9714e8b5bf4356f0313c6d905b77dff5242cc3caddadb20b4b860f"
+  },
+  {
+   "id": "001_f001824",
+   "file": "001_f001824.jpg",
+   "video": "001",
+   "sourceFrame": 1824,
+   "position": [
+    -21.223690115651124,
+    6.393110838991758,
+    -7.185858802246893
+   ],
+   "e57Quaternion": [
+    -0.01225485863142295,
+    0.06224691406371011,
+    -0.01850582481928158,
+    0.9978139478766705
+   ],
+   "sha256": "d817ddd98ba73f5c7173bf71329f112056c61704a6342aeac16aa84ea47f33af",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.904940215212461,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "d31cf406666fc7596cdae8d41de30a380b83bf0644f493c41ae2775e32f34ffa"
+  },
+  {
+   "id": "001_f001836",
+   "file": "001_f001836.jpg",
+   "video": "001",
+   "sourceFrame": 1836,
+   "position": [
+    -21.535322493629355,
+    6.413305116718653,
+    -7.117673343117505
+   ],
+   "e57Quaternion": [
+    -0.02619865067629087,
+    0.06655327341112162,
+    -0.03535651035379954,
+    0.9968120232403941
+   ],
+   "sha256": "e235dd2ab5e139730da81b58c4b58e55e89f032179f6f1702087d5ae1c8663cc",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.925134492939356,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "d98ba501b661dcb4e07dcb2a725c03a73c6afe4295759664e401cfe7e74e90b4"
+  },
+  {
+   "id": "001_f001848",
+   "file": "001_f001848.jpg",
+   "video": "001",
+   "sourceFrame": 1848,
+   "position": [
+    -21.895543083841492,
+    6.389226673332681,
+    -7.065456148268203
+   ],
+   "e57Quaternion": [
+    -0.028364806998666673,
+    0.041725387850373455,
+    -0.02100589145885333,
+    0.9985054743248448
+   ],
+   "sha256": "a58226eac2812b77fe685a14ae7741d0c041d4028bbb4eaa62ad7a16f5e37750",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9010560495533841,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "28fea605b41089babde1a42e53e11575a0a35c3ffbd61aebdd5da1dc10508951"
+  },
+  {
+   "id": "001_f001860",
+   "file": "001_f001860.jpg",
+   "video": "001",
+   "sourceFrame": 1860,
+   "position": [
+    -22.20339801121624,
+    6.387446253996924,
+    -7.001933120504187
+   ],
+   "e57Quaternion": [
+    -0.022469436412682012,
+    0.0164466030724621,
+    0.005161959517812728,
+    0.9995989134891103
+   ],
+   "sha256": "f9e7be4fa9b80bc8f8e738fc1a37084c98e7ace4a3a9bf195b825a682e98f99e",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8992756302176268,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "a790f385eca374b0b8186deb7079f47d4bbe8aa7013a24bd06a8afc947e4e42c"
+  },
+  {
+   "id": "001_f001872",
+   "file": "001_f001872.jpg",
+   "video": "001",
+   "sourceFrame": 1872,
+   "position": [
+    -22.474945794546628,
+    6.407435932970583,
+    -6.864527612926873
+   ],
+   "e57Quaternion": [
+    -0.020643901612768925,
+    0.00871878252777324,
+    -0.06213247919929596,
+    0.9978162993186596
+   ],
+   "sha256": "a433e1db2cd81e1eebe295867f0b056190b874c5e6bfc028dee861fea4b01b7e",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9192653091912861,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "48b38fa4671f6f2f359faa6251ec02976ffae7afd7132917aa9e5e9926b4cf74"
+  },
+  {
+   "id": "001_f001884",
+   "file": "001_f001884.jpg",
+   "video": "001",
+   "sourceFrame": 1884,
+   "position": [
+    -22.75979211971444,
+    6.404050482038766,
+    -6.770334364588785
+   ],
+   "e57Quaternion": [
+    0.0026322289699783237,
+    0.01937667064231995,
+    -0.11109696408623307,
+    0.9936171700289257
+   ],
+   "sha256": "b497c7fd800e8697ca5642ee038125f6e2fa8835a047f90a18b23f9f939527c1",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9158798582594692,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "dfa7ff399971bfac8f756654ebaf558174499dcbb7911818a208939d197c28db"
+  },
+  {
+   "id": "001_f001896",
+   "file": "001_f001896.jpg",
+   "video": "001",
+   "sourceFrame": 1896,
+   "position": [
+    -23.073260257365288,
+    6.405784015806581,
+    -6.676965796937126
+   ],
+   "e57Quaternion": [
+    -0.01698397895753805,
+    0.03409996039791356,
+    -0.12667288709953747,
+    0.991212750540215
+   ],
+   "sha256": "d1432b37224cfc77fef634c50ee45b92fa77b4d86af5444fe1ecd7615f23e237",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9176133920272838,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "51356d2679434b712a08f736e22d85a1980bbcfcdaaaff4fce89af26810a7339"
+  },
+  {
+   "id": "001_f001908",
+   "file": "001_f001908.jpg",
+   "video": "001",
+   "sourceFrame": 1908,
+   "position": [
+    -23.372303981653797,
+    6.386533505569487,
+    -6.511540442382623
+   ],
+   "e57Quaternion": [
+    -0.0158424852306375,
+    -0.0009508154772268616,
+    -0.07209725210344556,
+    0.9972713260947482
+   ],
+   "sha256": "7985a210827f936aed8a298a175c0f075d78e1f0fa7759ff62a506370dbca229",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8983628817901899,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "f87b3a5fce7839f12c46b56bffb3046a67a98fc5e1b0bfc73b88fb581d6ba801"
+  },
+  {
+   "id": "001_f001920",
+   "file": "001_f001920.jpg",
+   "video": "001",
+   "sourceFrame": 1920,
+   "position": [
+    -23.648049344542752,
+    6.397696771208303,
+    -6.381685332332316
+   ],
+   "e57Quaternion": [
+    -0.0282112055414881,
+    -0.002194167818580592,
+    -0.11594512238942525,
+    0.992852477512939
+   ],
+   "sha256": "ea1f95882c5d0467aa1d680b7a6316a07b919f258b75414d48b78584a8480b04",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9095261474290064,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "c2a003db75c6399e1c0c547afcb21c75675f92a60934e947e9c8a1a7ef78f1fa"
+  },
+  {
+   "id": "001_f001932",
+   "file": "001_f001932.jpg",
+   "video": "001",
+   "sourceFrame": 1932,
+   "position": [
+    -23.92599333896318,
+    6.374469453084228,
+    -6.315794203204961
+   ],
+   "e57Quaternion": [
+    -0.02649781526500693,
+    -0.012067887182404655,
+    -0.15564183658786912,
+    0.9873843479560983
+   ],
+   "sha256": "775aa8988802f12d22645f1a160a23ea0642cd3147802fb1162addec8b94a621",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8862988293049314,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "faeb9c0e224b265e4de6068c9156be984807da270953aae598c5f90330947cf8"
+  },
+  {
+   "id": "001_f001944",
+   "file": "001_f001944.jpg",
+   "video": "001",
+   "sourceFrame": 1944,
+   "position": [
+    -24.224757659608876,
+    6.389298757391568,
+    -6.257095159561764
+   ],
+   "e57Quaternion": [
+    -0.014290265776993367,
+    0.012742005985480006,
+    -0.16027500935652683,
+    0.9868866961122001
+   ],
+   "sha256": "06eee7732da9ccf6b2cbc8e2d2ea54778c35ade91852be267dce4f0f84fc3e2c",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9011281336122714,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "832c412bbfa5929746a334c3680a288b309188597d662841a568b9180566b71e"
+  },
+  {
+   "id": "001_f001956",
+   "file": "001_f001956.jpg",
+   "video": "001",
+   "sourceFrame": 1956,
+   "position": [
+    -24.53822995319992,
+    6.375256506939662,
+    -6.187893648817937
+   ],
+   "e57Quaternion": [
+    -0.00400014967972364,
+    -0.02503851118803355,
+    -0.17138316224970307,
+    0.9848781058878904
+   ],
+   "sha256": "e4defd1fa24d29e04754aab4fcb3d13bf38a1719b087b1494a7b8c1bee8fa71f",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8870858831603652,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "279f5a94ab3b0dbc3ef5fa077a5f2abc8e6cd0a80cb1785cb5821c8fb6624d3c"
+  },
+  {
+   "id": "001_f001968",
+   "file": "001_f001968.jpg",
+   "video": "001",
+   "sourceFrame": 1968,
+   "position": [
+    -24.81877048523791,
+    6.38619738753254,
+    -6.134669197727319
+   ],
+   "e57Quaternion": [
+    0.00509484836526677,
+    -0.027128622808631205,
+    -0.2219582739472148,
+    0.9746653810262347
+   ],
+   "sha256": "1a532ab8578b7fd87a06ce59b8360f328410560bd71f9e53f8c169e8345c1032",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8980267637532435,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "ceff201feb9ed00237175336a3951f16e1aee9554e7b8822d1aeb44f5e0d2aaa"
+  },
+  {
+   "id": "001_f001980",
+   "file": "001_f001980.jpg",
+   "video": "001",
+   "sourceFrame": 1980,
+   "position": [
+    -25.078363816457816,
+    6.3630460811606,
+    -6.153986836352237
+   ],
+   "e57Quaternion": [
+    -0.0157852531670944,
+    -0.044123475230609555,
+    -0.22456996019557854,
+    0.9733305079436178
+   ],
+   "sha256": "1e408acaf7a321e5228f9b80901262a2e4f8056c379b17f00037d27d18263080",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.874875457381303,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "84af9df1fb1d752c2e59426a083234b79c78facfac5781b888c1524cdf00445e"
+  },
+  {
+   "id": "001_f001992",
+   "file": "001_f001992.jpg",
+   "video": "001",
+   "sourceFrame": 1992,
+   "position": [
+    -25.316752561012333,
+    6.375240276709924,
+    -6.19015618933213
+   ],
+   "e57Quaternion": [
+    -0.01608267957054359,
+    -0.024941285763554248,
+    -0.23609792778881836,
+    0.9712759897043259
+   ],
+   "sha256": "7ddcbc20597b108ba3442fc054d0d6d62656df6c14198dfccab6d873b3765ad6",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8870696529306272,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "5d64137f78626ae568121b0168ec4e1f3af22df97e621fb2066b38e34d28a820"
+  },
+  {
+   "id": "001_f002004",
+   "file": "001_f002004.jpg",
+   "video": "001",
+   "sourceFrame": 2004,
+   "position": [
+    -25.586376336693935,
+    6.356631992633023,
+    -6.215048749448486
+   ],
+   "e57Quaternion": [
+    -0.0027218257692487747,
+    -0.055630441797781816,
+    -0.30179104641062404,
+    0.9517457695814814
+   ],
+   "sha256": "665981842ec30a213fe5a03622c957a1516e3a3ac401ff16127da314bc3f6c6b",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8684613688537262,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "ae2883d22c2692087ee0ac8ad7ca268a63e45828189f4010a1a43adb25264ffd"
+  },
+  {
+   "id": "001_f002016",
+   "file": "001_f002016.jpg",
+   "video": "001",
+   "sourceFrame": 2016,
+   "position": [
+    -25.772140827354026,
+    6.385627641822056,
+    -6.275161239240034
+   ],
+   "e57Quaternion": [
+    -0.00611534331312227,
+    -0.03509066515386454,
+    -0.44004258324298157,
+    0.8972701782228504
+   ],
+   "sha256": "985b491f8fc36a0bdd1d281a987dfccf95ab85189c9535f873bb08f0a0c87f32",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8974570180427595,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "d5905b634fd3402c341750245939846cbc48ac2c39bfe2af6e142e9bbb2597dd"
+  },
+  {
+   "id": "001_f002028",
+   "file": "001_f002028.jpg",
+   "video": "001",
+   "sourceFrame": 2028,
+   "position": [
+    -25.900754603152762,
+    6.372439025587474,
+    -6.423395962769276
+   ],
+   "e57Quaternion": [
+    -0.016273309303902053,
+    -0.03476771949252208,
+    -0.565024060069955,
+    0.8241809246929055
+   ],
+   "sha256": "ced2ccc3a8a5f9fde1182530601ac86f1c6555d560c5b69769a4caec38ca9460",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8842684018081775,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "59e7be96ee3d08e689f053860a648d0bc572820eb2f832df53d214363ec0b5b2"
+  },
+  {
+   "id": "001_f002040",
+   "file": "001_f002040.jpg",
+   "video": "001",
+   "sourceFrame": 2040,
+   "position": [
+    -26.02304878780402,
+    6.380124384637921,
+    -6.6002121919090975
+   ],
+   "e57Quaternion": [
+    -0.006582208961686303,
+    -0.021779220384485494,
+    -0.6593786102972433,
+    0.7514666914555195
+   ],
+   "sha256": "f741c13994ca65c5f710aad6b38c1768a5cb8d89570b97a05d86abae5ea47de3",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.891953760858624,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "80a776f8827f08e725b3137311bd393c9e968c6dab67c3bdf7063f7ce4b944ed"
+  },
+  {
+   "id": "001_f002052",
+   "file": "001_f002052.jpg",
+   "video": "001",
+   "sourceFrame": 2052,
+   "position": [
+    -26.177019438202702,
+    6.369070604371543,
+    -6.794018382227224
+   ],
+   "e57Quaternion": [
+    0.00029782855626765437,
+    -0.03229990639572541,
+    -0.6610275724174277,
+    0.7496660428810291
+   ],
+   "sha256": "5b214d386ab9af564004c8eba379e371b13710352c395f58fd098afe32070243",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.880899980592246,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "f6939604ce3caa5cec2824a8f0dc6bcbf5147ef3a9ab396769e0d65a39957fef"
+  },
+  {
+   "id": "001_f002064",
+   "file": "001_f002064.jpg",
+   "video": "001",
+   "sourceFrame": 2064,
+   "position": [
+    -26.314227370817015,
+    6.388577175297518,
+    -6.995976895023878
+   ],
+   "e57Quaternion": [
+    -0.019626150192565257,
+    -0.015288617018848278,
+    -0.6704179186991281,
+    0.7415665086190173
+   ],
+   "sha256": "cf4dd0fd8dcfa8437179a5b9c7d51f19b2599febdef2a2286ea0290adfad12c7",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9004065515182207,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "4f86131b33c5b30e62a006a51ec9bf73e4907207cbd6691f48302f68a9e81cd0"
+  },
+  {
+   "id": "001_f002076",
+   "file": "001_f002076.jpg",
+   "video": "001",
+   "sourceFrame": 2076,
+   "position": [
+    -26.40748664167438,
+    6.368126738549089,
+    -7.2016684183905655
+   ],
+   "e57Quaternion": [
+    -0.016243561052979402,
+    -0.017397044308336742,
+    -0.7040699788452421,
+    0.7097316073435875
+   ],
+   "sha256": "dda3fd1295964dbf8a8e82a763ac5adfe7b4ee7296008b48cb7dee3dfa6221ac",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8799561147697919,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "e5618a51f6b44c25ce35d165577c59ec6edbee7f030bd6699f03874924f77ffc"
+  },
+  {
+   "id": "001_f002088",
+   "file": "001_f002088.jpg",
+   "video": "001",
+   "sourceFrame": 2088,
+   "position": [
+    -26.48931496411319,
+    6.3851415344336875,
+    -7.4464598445426295
+   ],
+   "e57Quaternion": [
+    0.009234693740497112,
+    -0.02914043099892288,
+    -0.697593740839675,
+    0.7158411335303559
+   ],
+   "sha256": "bed24a1b9c04488d9f7a2da5ff2a888bb3458615e9d3d91f2077cafde624105d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8969709106543906,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "c0903a7b692a95b8ac342c2a51d62185f59b878d2715053415387ba31d23a800"
+  },
+  {
+   "id": "001_f002100",
+   "file": "001_f002100.jpg",
+   "video": "001",
+   "sourceFrame": 2100,
+   "position": [
+    -26.557934782496364,
+    6.376946040195181,
+    -7.706177333546391
+   ],
+   "e57Quaternion": [
+    -0.0005869213072689457,
+    0.002440402190694109,
+    -0.746076864258641,
+    0.6658550987854042
+   ],
+   "sha256": "c81bdafe6fd26f13fa0fd2f6739cf3444cc9369d4798f1466a03a658a623c911",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8887754164158839,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "0866f62b8e33fbe8c20a0e04bda8949d695303f38f7155d32a6f204b39b723f4"
+  },
+  {
+   "id": "001_f002112",
+   "file": "001_f002112.jpg",
+   "video": "001",
+   "sourceFrame": 2112,
+   "position": [
+    -26.59788017750665,
+    6.385497896476563,
+    -7.913160073540024
+   ],
+   "e57Quaternion": [
+    -0.002253536525445747,
+    0.029028591527561706,
+    -0.8393327290344559,
+    0.5428377588364937
+   ],
+   "sha256": "cbdc13a8b2b2187441dd775dbed5de2d39ecec186ece34610084fb946dbd71af",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8973272726972663,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "583ab86cb313b3f2c87c5b54696b5ff6e8c7a959bd650ea07b7df500a196c7b0"
+  },
+  {
+   "id": "001_f002124",
+   "file": "001_f002124.jpg",
+   "video": "001",
+   "sourceFrame": 2124,
+   "position": [
+    -26.535377307557404,
+    6.360952280851752,
+    -8.098195368338729
+   ],
+   "e57Quaternion": [
+    0.000791675513791969,
+    0.023346031601072813,
+    -0.9274695942951569,
+    0.37316817618379505
+   ],
+   "sha256": "c45c4e4135c0d09bb377387616baf6c205016cfbb42bb6e2f6462c40178721b9",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.872781657072455,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "e539f9c07544652b386a8143a2a91f6435b739501cf507ce63d02e3bd39551a8"
+  },
+  {
+   "id": "001_f002136",
+   "file": "001_f002136.jpg",
+   "video": "001",
+   "sourceFrame": 2136,
+   "position": [
+    -26.434163729435856,
+    6.373467985931858,
+    -8.214746179373813
+   ],
+   "e57Quaternion": [
+    0.024096968299772432,
+    0.027973833064890017,
+    -0.9667736465130667,
+    0.2529535870278287
+   ],
+   "sha256": "1357d6d4078c12f04bc06cfaf65ee63f3f7c26992cb22a71db9ab260a271c389",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8852973621525608,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "bfe33f56b05ed8abe3907b4085c6485b2128e2733cf9b7e85d50550c99546e0c"
+  },
+  {
+   "id": "001_f002148",
+   "file": "001_f002148.jpg",
+   "video": "001",
+   "sourceFrame": 2148,
+   "position": [
+    -26.313669306415,
+    6.314926926438002,
+    -8.325143916780917
+   ],
+   "e57Quaternion": [
+    0.02039992794599917,
+    0.00025722408612422105,
+    -0.9931453016780288,
+    0.11509207848685664
+   ],
+   "sha256": "2d31adb6b859d2c3194c730d3d437130039b8c170bdf223182d49fbadf303ea1",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 2.089964540625221,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "21be20ffeef6e3129e01fe7ef785bba510ebe44cf1d06fb9f534f0f4a7cc675e"
+  },
+  {
+   "id": "001_f002160",
+   "file": "001_f002160.jpg",
+   "video": "001",
+   "sourceFrame": 2160,
+   "position": [
+    -26.14612449169654,
+    6.242803147034802,
+    -8.390934558336493
+   ],
+   "e57Quaternion": [
+    -0.009723555177255226,
+    0.008067090575515244,
+    -0.999776642189866,
+    0.016942262420295614
+   ],
+   "sha256": "71546d23dac43162e77dc51ae26edf7b1760a2f38cd2e3c21e4a49cfc64a3bd9",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 2.006882435976622,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "c77b5a4e55b384a193c4cd7d582327abea8589c47f3c06797058d351c7f0abc7"
+  },
+  {
+   "id": "001_f002172",
+   "file": "001_f002172.jpg",
+   "video": "001",
+   "sourceFrame": 2172,
+   "position": [
+    -25.99495487322666,
+    6.14973403384434,
+    -8.415118333461196
+   ],
+   "e57Quaternion": [
+    -0.010360424373753202,
+    -0.016504766019326583,
+    0.9980554791903945,
+    0.059207387744057594
+   ],
+   "sha256": "8dec3f992c022710d6e9956f2779c13a2cfb2275f4f0f3c29d99329fa24a3d10",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9097851864553386,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "fd33d685ba9b23c7ab2a2ca0979cd1dc83b4e68261b7ecf4862629efef5fe6fd"
+  },
+  {
+   "id": "001_f002184",
+   "file": "001_f002184.jpg",
+   "video": "001",
+   "sourceFrame": 2184,
+   "position": [
+    -25.75375761512715,
+    6.048571297293007,
+    -8.449249205841262
+   ],
+   "e57Quaternion": [
+    0.02273106264806457,
+    -0.01785667140499192,
+    0.9957826029038611,
+    0.08707149838629925
+   ],
+   "sha256": "59958051a2378ec4b578bf717c9e68cc36fddcca87658e56d2b7544c1742e680",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8029374893745649,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "1bcdfdcb4b81c70629405a93167c72de1f5b5f8f5ba1df6fc012a7cbcc0d3d92"
+  },
+  {
+   "id": "001_f002196",
+   "file": "001_f002196.jpg",
+   "video": "001",
+   "sourceFrame": 2196,
+   "position": [
+    -25.518108009704072,
+    5.946730097359134,
+    -8.526173229337093
+   ],
+   "e57Quaternion": [
+    0.007864552916989275,
+    -0.025578416752248086,
+    0.9887941801010616,
+    0.14686716039378422
+   ],
+   "sha256": "08a9685f31517e5744e2c9cff69487e5dfbae662fb6291812bb336ac5fa0917d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.6882835481644118,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "7087021fb6ce73ac4e283d9480326eb3caa57665fae3088d3793d2c8d5647f01"
+  },
+  {
+   "id": "001_f002208",
+   "file": "001_f002208.jpg",
+   "video": "001",
+   "sourceFrame": 2208,
+   "position": [
+    -25.2617758279814,
+    5.939397694307443,
+    -8.539438920657272
+   ],
+   "e57Quaternion": [
+    0.015161131218642534,
+    -0.0032645144567473032,
+    0.9799219147669017,
+    0.1987775742006673
+   ],
+   "sha256": "c99771f49babe4d0849f3727473f775d419dc18641d70a374e75de5e4f5fc75e",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.6787415639830279,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "326a1c06d2eab0e5f3a829e66a4ba54970b0736e7c0665d2db83261a76976f74"
+  },
+  {
+   "id": "001_f002220",
+   "file": "001_f002220.jpg",
+   "video": "001",
+   "sourceFrame": 2220,
+   "position": [
+    -25.0046861373583,
+    5.960308203689602,
+    -8.497335672653334
+   ],
+   "e57Quaternion": [
+    -0.01749060751380589,
+    -0.0020165453442872916,
+    0.9760365266179514,
+    0.21689331686623675
+   ],
+   "sha256": "e86d9d1748db6645d1f57a84d3d585e77adb5569f5a8d17305ceb6742c3b8e82",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.7066649413750543,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "0749d5ad8c10c9ca721866018c148c61dab2eb5988e2837caf86fc78c92494f1"
+  },
+  {
+   "id": "001_f002232",
+   "file": "001_f002232.jpg",
+   "video": "001",
+   "sourceFrame": 2232,
+   "position": [
+    -24.67997860536715,
+    5.945032039905209,
+    -8.497379717963597
+   ],
+   "e57Quaternion": [
+    0.004271021037031327,
+    -0.017094471746371975,
+    0.9696701616081839,
+    0.24378128538050742
+   ],
+   "sha256": "34141ed5f2fc85b85104445c1a8329abb87cb53e3d73ad8e4aaa362c26f0f97a",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.6913814412458041,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "0fe443db32ec7293327a402ef9dcb8102acb4cabfa5d83c32c438a6991967ba8"
+  },
+  {
+   "id": "001_f002244",
+   "file": "001_f002244.jpg",
+   "video": "001",
+   "sourceFrame": 2244,
+   "position": [
+    -24.373075952359986,
+    5.96446527399417,
+    -8.56084735816983
+   ],
+   "e57Quaternion": [
+    0.025179084226426316,
+    0.012354386848345889,
+    0.9760282017848659,
+    0.2158294052341365
+   ],
+   "sha256": "1f2913e329dbce470dde66a1a0bf3e40d2d70e3504e0955dfc8a525e683c5f2e",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.7002432775266163,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "79e8929e6fa14c06d81ef007ff47eb128314af2d331b04121e5f661c924ec020"
+  },
+  {
+   "id": "001_f002256",
+   "file": "001_f002256.jpg",
+   "video": "001",
+   "sourceFrame": 2256,
+   "position": [
+    -24.071908152020754,
+    5.941823029163176,
+    -8.564908901032226
+   ],
+   "e57Quaternion": [
+    0.003669929822734011,
+    -0.0036853207453615743,
+    0.9748548971636,
+    0.22277989025548778
+   ],
+   "sha256": "a2226c30db90f3653cf41e1790cdaabe49558e77fa70dfb2057f9251e2f2d4cd",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.6769245275479001,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "a9ddae9712b00afcf6c00b1ea530a86de924c019ea2ee966d9cbe97afc1e9199"
+  },
+  {
+   "id": "001_f002268",
+   "file": "001_f002268.jpg",
+   "video": "001",
+   "sourceFrame": 2268,
+   "position": [
+    -23.73847471726681,
+    5.961208524405414,
+    -8.58659997098385
+   ],
+   "e57Quaternion": [
+    -0.012950697936159888,
+    -0.0098137842839173,
+    0.974478415403571,
+    0.22389235577290392
+   ],
+   "sha256": "83668570f0c51b71deaaabb15babdf33de8343602b15da903794f14a4051ae0d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.6926970803741597,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "f0c717c87f313bca0bebd35f1d00eb61584f8ca77e3157f56fc76730abe2bc04"
+  },
+  {
+   "id": "001_f002280",
+   "file": "001_f002280.jpg",
+   "video": "001",
+   "sourceFrame": 2280,
+   "position": [
+    -23.392810334448427,
+    5.958506442584355,
+    -8.644614735234882
+   ],
+   "e57Quaternion": [
+    -0.004896216406072333,
+    -0.020971608954681868,
+    0.9709411715875413,
+    0.23834735156692954
+   ],
+   "sha256": "0caaaf8f6d72617de53b1e5d790fce508209f307b56cd609ed2d539736908d8e",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.6803318513232472,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "a247796b1cb66f1978631a0df466926a0070f21fce6b1d7306ce2fa90b39a5e7"
+  },
+  {
+   "id": "001_f002292",
+   "file": "001_f002292.jpg",
+   "video": "001",
+   "sourceFrame": 2292,
+   "position": [
+    -23.087620744470573,
+    5.952914409289983,
+    -8.661506728574793
+   ],
+   "e57Quaternion": [
+    0.016238506394994395,
+    -0.02588693903767928,
+    0.9682934228572011,
+    0.24793955825725908
+   ],
+   "sha256": "0c71e60f066f872e4ba50cbfe9114ddaf2bc02d6921f64d8b122590fad05b996",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.671926227027404,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "0947c927724aa5134409c5a4a26bc1fd1930336cf89ad63c8872e90b36ab5d01"
+  },
+  {
+   "id": "001_f002304",
+   "file": "001_f002304.jpg",
+   "video": "001",
+   "sourceFrame": 2304,
+   "position": [
+    -22.736275573211774,
+    5.959436013420663,
+    -8.63416158479513
+   ],
+   "e57Quaternion": [
+    0.01594725765637421,
+    -0.030732153489361414,
+    0.9698904053812499,
+    0.24106808429267942
+   ],
+   "sha256": "871d7a5f7c6d7ecde274f876a8b0c17692e7a2a236868c14d188edf58d0585e6",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.6830025363917542,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "47e8bd6bdb586956232641969496b5cf1b1eb05016ad97b773e6d7d34a1d140a"
+  },
+  {
+   "id": "001_f002316",
+   "file": "001_f002316.jpg",
+   "video": "001",
+   "sourceFrame": 2316,
+   "position": [
+    -22.39169355230095,
+    5.946064118576401,
+    -8.645681547675437
+   ],
+   "e57Quaternion": [
+    0.02114521588069487,
+    -0.026128373784182,
+    0.9719562217115618,
+    0.23274726852304473
+   ],
+   "sha256": "d81a3dbfa698b6fee937f53d1991ee95e77e299ecb61ab5cf6c2b24a3297d831",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.6677118352085891,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "40bfbbea830058f6ed878892999b50dbf310eb3605fdfeaeb9085fba664f7f6a"
+  },
+  {
+   "id": "001_f002328",
+   "file": "001_f002328.jpg",
+   "video": "001",
+   "sourceFrame": 2328,
+   "position": [
+    -22.05567888433747,
+    5.963700497562934,
+    -8.633238810306349
+   ],
+   "e57Quaternion": [
+    0.034285132372922265,
+    -0.0019435007728707719,
+    0.9632590726085953,
+    0.2663695018956675
+   ],
+   "sha256": "4cb791e8ec7703954036869619176424d1910a582ecf9c1bbe1b4c6fcd7a0d08",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.687420721162825,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "50fe6a470102250e531192a6c160dc63d6c5f2610a94e2a1d07827e71c43b759"
+  },
+  {
+   "id": "001_f002340",
+   "file": "001_f002340.jpg",
+   "video": "001",
+   "sourceFrame": 2340,
+   "position": [
+    -21.741607694066158,
+    5.945144550580702,
+    -8.534262166826052
+   ],
+   "e57Quaternion": [
+    0.037249836157155554,
+    -0.027513175963466252,
+    0.9609110250387914,
+    0.2729569138409351
+   ],
+   "sha256": "fbc045235420cc98431c88428eca5b75d962865701a01b4a1cca4b2af28f8510",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.685350678943185,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "5806c4951a34acbc620fb72aae9a00025bfafdb274f0c2e5d820ed68e90459b3"
+  },
+  {
+   "id": "001_f002352",
+   "file": "001_f002352.jpg",
+   "video": "001",
+   "sourceFrame": 2352,
+   "position": [
+    -21.421020879320572,
+    5.968915328961049,
+    -8.459551278969878
+   ],
+   "e57Quaternion": [
+    0.031096524630970127,
+    -0.028533023254291356,
+    0.966582475811936,
+    0.2528580435602429
+   ],
+   "sha256": "230a46eeaa74f791ba54f9072155ae666b6c5b8f9952d929044f02cdce4637f6",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.7215655707901245,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "5fed14897e77dee7709bef21ae04b630004cda9c99e42ff7846e1236b89d292c"
+  },
+  {
+   "id": "001_f002364",
+   "file": "001_f002364.jpg",
+   "video": "001",
+   "sourceFrame": 2364,
+   "position": [
+    -21.069253013050297,
+    5.9558304703538045,
+    -8.430503522120617
+   ],
+   "e57Quaternion": [
+    0.04168129884002763,
+    -0.03544867198331964,
+    0.9728153610473776,
+    0.2250251859056839
+   ],
+   "sha256": "5938c10287d5f70febc5d35b087bd9ada88a69879eb951974fcfc4ce40ea2b5c",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.7133190107557494,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "08ab07ffcca9f92dae7783a708b63ac5f3067a3fcae40809a8940bb6342f9921"
+  },
+  {
+   "id": "001_f002376",
+   "file": "001_f002376.jpg",
+   "video": "001",
+   "sourceFrame": 2376,
+   "position": [
+    -20.75849405660034,
+    5.971801852797174,
+    -8.390353834913103
+   ],
+   "e57Quaternion": [
+    0.03675379758784475,
+    -0.016506018201690436,
+    0.9695326063393916,
+    0.24162622988976934
+   ],
+   "sha256": "a05e4a13bcdea0ac52dabd94803bb751fb09036a89199674ef96068999efbfc4",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.7359778691154215,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "420705c83bb90b4f91dee09a686fe657a1e9b2f60f5e019fa27045675f10fb00"
+  },
+  {
+   "id": "001_f002388",
+   "file": "001_f002388.jpg",
+   "video": "001",
+   "sourceFrame": 2388,
+   "position": [
+    -20.409630309400516,
+    5.9770173676955975,
+    -8.295825198019191
+   ],
+   "e57Quaternion": [
+    0.05578402662737444,
+    -0.022873411301479293,
+    0.9748288703618074,
+    0.21464767163375476
+   ],
+   "sha256": "f69b91f50004d220477e4cd53aacbe7c2832455156c42717cf48716826d0fde3",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.7569384128446197,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "8061c169b2763c4518722928e474ee1efe5459f4e46a6ee4df8c59065a025e89"
+  },
+  {
+   "id": "001_f002400",
+   "file": "001_f002400.jpg",
+   "video": "001",
+   "sourceFrame": 2400,
+   "position": [
+    -20.105474094214628,
+    6.009104095935712,
+    -8.291414501579663
+   ],
+   "e57Quaternion": [
+    0.06945122628546192,
+    -0.054264309438996856,
+    0.9840818527673053,
+    0.15432050720050822
+   ],
+   "sha256": "ab61f46f3972899c759798172dfaf9ddc90fb66fcb57a50cd65248a8ecd0f533",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.7897598025046602,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "882a3377f7c24eabe6e003b7345e664d01daaab569bdf2530b92542e337f6fbf"
+  },
+  {
+   "id": "001_f002412",
+   "file": "001_f002412.jpg",
+   "video": "001",
+   "sourceFrame": 2412,
+   "position": [
+    -19.89644077427729,
+    6.117782019275753,
+    -8.340046014236158
+   ],
+   "e57Quaternion": [
+    0.07651930904355697,
+    -0.033643626103115616,
+    0.9908180696834051,
+    0.10626596141277618
+   ],
+   "sha256": "526960e7f3bb602c691adba80ea642b8bb27098a2ae48e39b5088d3d3e6b50e8",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.890337486657712,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "6a295d26a284c2bcf1f0173731ac5291bbf5d8c5cd01734e56e7c3add5140658"
+  },
+  {
+   "id": "001_f002424",
+   "file": "001_f002424.jpg",
+   "video": "001",
+   "sourceFrame": 2424,
+   "position": [
+    -19.67703660688655,
+    6.15610169473273,
+    -8.371359284803013
+   ],
+   "e57Quaternion": [
+    0.09003467232022735,
+    -0.01979218471901629,
+    0.992894154374406,
+    0.07525440461109892
+   ],
+   "sha256": "f1bb1ad301ad3a25b9997f01b51f66f01b28ba87b9a353242e1692b5c7be31f2",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9234415114498615,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "f87c37eddb6b54e0cc69a0c70c87f876ae6b05d2115f06c3d57dbdea6f8293a2"
+  },
+  {
+   "id": "001_f002436",
+   "file": "001_f002436.jpg",
+   "video": "001",
+   "sourceFrame": 2436,
+   "position": [
+    -19.539652473022525,
+    6.294794563794961,
+    -8.439486827917783
+   ],
+   "e57Quaternion": [
+    -0.07301933099980044,
+    -0.0033804962090963698,
+    -0.997279225926836,
+    0.009533891151717181
+   ],
+   "sha256": "12ff2e684bd404a7994bb54c0ad5f0190a858f938dacd54dd6226968b9a2294a",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 2.0507868125606397,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "b3e5d8c6d136996486a0c4fc3f4b75e5ab82d01802d9d3c1c0e6c91155984709"
+  },
+  {
+   "id": "001_f002448",
+   "file": "001_f002448.jpg",
+   "video": "001",
+   "sourceFrame": 2448,
+   "position": [
+    -19.39262002611227,
+    6.296099206357911,
+    -8.549426848357143
+   ],
+   "e57Quaternion": [
+    -0.045586266027162356,
+    0.006629860523661696,
+    -0.9947975084360273,
+    0.09086173291661166
+   ],
+   "sha256": "2311c0021e797afc875b61acd92f238bded62ca478402d4ba92fb8f28c50095b",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8079285825786142,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "85f55e4ee99b3267d5854d9d55506b634bdfb6aafda2d85afdcb8a2c93f71fe4"
+  },
+  {
+   "id": "001_f002460",
+   "file": "001_f002460.jpg",
+   "video": "001",
+   "sourceFrame": 2460,
+   "position": [
+    -19.2481384323568,
+    6.393096553375254,
+    -8.74055539742884
+   ],
+   "e57Quaternion": [
+    -0.006414155953124839,
+    0.0025346865118565124,
+    -0.9804735583260643,
+    0.19652998598463695
+   ],
+   "sha256": "54e81ed7eb8870d00cf9a0256e4b7f7ee792f85bd9b313dd59a451d3cedbb6f2",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.904925929595957,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "71cf39a03a299c8249ea464c0d0800d9fdd3b73edbeddd2575dd007513aa815c"
+  },
+  {
+   "id": "001_f002472",
+   "file": "001_f002472.jpg",
+   "video": "001",
+   "sourceFrame": 2472,
+   "position": [
+    -19.118583415039247,
+    6.452209320569841,
+    -8.9091956846429
+   ],
+   "e57Quaternion": [
+    -0.012969173757621423,
+    -0.01372719881505855,
+    -0.9502610700875477,
+    0.31088142952065406
+   ],
+   "sha256": "3f9d19b94ca86e3f713f4e45cc359a08efffb180f396853266ba6a7426b8ab91",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9640386967905439,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "238015295f36c19392b48b28b73e310652461610a08f789fa66e712ba103ae1c"
+  },
+  {
+   "id": "001_f002484",
+   "file": "001_f002484.jpg",
+   "video": "001",
+   "sourceFrame": 2484,
+   "position": [
+    -18.931537199123618,
+    6.453136833741448,
+    -9.111569514076976
+   ],
+   "e57Quaternion": [
+    -0.012917662521919667,
+    -0.0080406147048788,
+    -0.9102357147405503,
+    0.41381085790599653
+   ],
+   "sha256": "4eb139c244fe159393554053f091a8c72e7354cdc677da26d2712773d9142830",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9649662099621512,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "a8561c692f4de0915a91925363bcd0e1bc6fa5e22e4875f4e91d5347df5638b9"
+  },
+  {
+   "id": "001_f002496",
+   "file": "001_f002496.jpg",
+   "video": "001",
+   "sourceFrame": 2496,
+   "position": [
+    -18.792968599506324,
+    6.455736975976985,
+    -9.31923062745026
+   ],
+   "e57Quaternion": [
+    -0.03057004906960753,
+    -0.021635185060190444,
+    -0.8997962131440678,
+    0.4347000870472522
+   ],
+   "sha256": "8890d9c72d214b56f8dc50c7cddb4370ea3c031145531925ba07798d75db9db6",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9675663521976885,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "64ffd75208312fff8d30f1178e302b109f4fb76c4b856bc845f3db4c476861f1"
+  },
+  {
+   "id": "001_f002508",
+   "file": "001_f002508.jpg",
+   "video": "001",
+   "sourceFrame": 2508,
+   "position": [
+    -18.695367533819883,
+    6.4600194350070055,
+    -9.544827612151867
+   ],
+   "e57Quaternion": [
+    -0.00925109648925891,
+    -0.027111099991090997,
+    -0.9091962989599383,
+    0.41538114476775445
+   ],
+   "sha256": "e1de65d310b2dc0176de75443fa7074e8a5ffa96a054b19ab037b948ce5f043a",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9718488112277086,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "adcb3b9fb3f24c6907f45341c3e09b11659febc533c25615b6bd190ec6693431"
+  },
+  {
+   "id": "001_f002520",
+   "file": "001_f002520.jpg",
+   "video": "001",
+   "sourceFrame": 2520,
+   "position": [
+    -18.555501122069835,
+    6.4532835448739085,
+    -9.743112874506677
+   ],
+   "e57Quaternion": [
+    -0.03857102463357521,
+    -0.028233483875837677,
+    -0.9056506346553622,
+    0.4213218180859956
+   ],
+   "sha256": "8f44ef2bd7b6c9df98498298b26209a5f49a9e21b3da30d1f3dfc0efd4901f2c",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9651129210946117,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "a907103ae30e4e0a7b1dcde50377eb5edc2ce19ffd3914f475266d90c0f3a3d9"
+  },
+  {
+   "id": "001_f002532",
+   "file": "001_f002532.jpg",
+   "video": "001",
+   "sourceFrame": 2532,
+   "position": [
+    -18.392701416015928,
+    6.465639271838666,
+    -9.936965314438899
+   ],
+   "e57Quaternion": [
+    -0.03203222461437855,
+    -0.008149052158226795,
+    -0.8865769211917509,
+    0.4613988430255676
+   ],
+   "sha256": "97200608bc9fb5ff0b2135c573fc0cea953b988a8c52d969f411877406a002bc",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9722061325052636,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "9b61153d14e8269824516fb8562d40923e8a52b7ddcc7c9c2ac7d2d67a104eb5"
+  },
+  {
+   "id": "001_f002544",
+   "file": "001_f002544.jpg",
+   "video": "001",
+   "sourceFrame": 2544,
+   "position": [
+    -18.2908265522736,
+    6.457951249340146,
+    -10.147113771401397
+   ],
+   "e57Quaternion": [
+    -0.03438708839807739,
+    -0.03740049034467413,
+    -0.8706413935050193,
+    0.489287538558994
+   ],
+   "sha256": "952184b05375184aeffa5d4f4fbe382a2e199b0a5113b39e2b19a42750a0a576",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9295150292225483,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "8579b698e9ab62671bb639e7286d598fe9ba54729806cbbd1b86cd79dbb7c043"
+  },
+  {
+   "id": "001_f002556",
+   "file": "001_f002556.jpg",
+   "video": "001",
+   "sourceFrame": 2556,
+   "position": [
+    -18.186217119383667,
+    6.479434645211995,
+    -10.357842574203861
+   ],
+   "e57Quaternion": [
+    -0.034057794898322134,
+    -0.0289363960771553,
+    -0.8698824244886211,
+    0.49123041350727514
+   ],
+   "sha256": "00bde87515ce520540a0d65715d96bee1ce9aeb885562c160a8840e477551f1e",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9158986798254238,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "c7c35309f9d952a2a32ba7d01cdb8580f27f2a073fefc39b0e1c9eed631263c4"
+  },
+  {
+   "id": "001_f002568",
+   "file": "001_f002568.jpg",
+   "video": "001",
+   "sourceFrame": 2568,
+   "position": [
+    -18.065441014884634,
+    6.4848941156599835,
+    -10.512964980849086
+   ],
+   "e57Quaternion": [
+    -0.0293687904547574,
+    -0.005544113926917276,
+    -0.8912766333295872,
+    0.45247397696294844
+   ],
+   "sha256": "57a86d6e98cf1459e23b7a84ffa5eb3c53b78d085513ca857fb0276f8ffefda0",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.895520405805887,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "a223b8d03c6858bee46d3da3efc40fbe4bf862ee39157b4775abdef3a0443351"
+  },
+  {
+   "id": "001_f002580",
+   "file": "001_f002580.jpg",
+   "video": "001",
+   "sourceFrame": 2580,
+   "position": [
+    -17.928260375382816,
+    6.487665687079756,
+    -10.722171424288005
+   ],
+   "e57Quaternion": [
+    -0.008895708910348354,
+    -0.00020074215528807044,
+    -0.8838604532289761,
+    0.4676660403358774
+   ],
+   "sha256": "c1ddc659cee974f5e125ecdfdc8d0d4189cb2c6cc424dbbe20ed00aa910bd964",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.863445801592909,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "f8a7197e4e14acee7102f0a2c5847241304b81893664f2bdb5ee68e0a440a189"
+  },
+  {
+   "id": "001_f002592",
+   "file": "001_f002592.jpg",
+   "video": "001",
+   "sourceFrame": 2592,
+   "position": [
+    -17.850246915150613,
+    6.489376803533346,
+    -10.969541837893106
+   ],
+   "e57Quaternion": [
+    -0.01938292146244249,
+    -0.026776763653268552,
+    -0.8457880207911656,
+    0.5324940667932375
+   ],
+   "sha256": "6cf24cb101b7bd14358f0537f41ce6b45058bfb1725ff6a898ff8ebc1fb76e98",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8239540146505222,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "b7c78f0959559cd08942eb1272940a08823763b9375c5353e1886f2849be170b"
+  },
+  {
+   "id": "001_f002604",
+   "file": "001_f002604.jpg",
+   "video": "001",
+   "sourceFrame": 2604,
+   "position": [
+    -17.86631300875568,
+    6.48815089844635,
+    -11.198444452341148
+   ],
+   "e57Quaternion": [
+    -0.007718048400624294,
+    -0.021005748045721875,
+    -0.7681769077019742,
+    0.6398464102824661
+   ],
+   "sha256": "6bd7ffb75ce123cb3a02bf22cd79f9c7db189fdcdc148fd5547e47f09741feb5",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.7846012690382675,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "ee7a7ffe1ff0e32ae840b3e32dc32f585352154448e3a6a2cb86951430fbc389"
+  },
+  {
+   "id": "001_f002616",
+   "file": "001_f002616.jpg",
+   "video": "001",
+   "sourceFrame": 2616,
+   "position": [
+    -17.95321245542968,
+    6.490611172192861,
+    -11.400411256606308
+   ],
+   "e57Quaternion": [
+    -0.019186344442738198,
+    -0.041369386892914056,
+    -0.5891774023860982,
+    0.8067158400159247
+   ],
+   "sha256": "ece03d96bfa1b7b54efeea6e3acb74395205d9d6930d9f69410d57f624dd9748",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.7534212274210503,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "2d6e11e55abb679a48c42e04353859731596bdb89f946985ace1ae67e8abdbd3"
+  },
+  {
+   "id": "001_f002628",
+   "file": "001_f002628.jpg",
+   "video": "001",
+   "sourceFrame": 2628,
+   "position": [
+    -18.112412063551684,
+    6.497921847015225,
+    -11.585793859697796
+   ],
+   "e57Quaternion": [
+    -0.002921710593372251,
+    -0.029011272819838157,
+    -0.4422861411682074,
+    0.8963998990334158
+   ],
+   "sha256": "9f1006e4837e7a060e561d0d2fdc0ec32f5999fee7bd765c759c2eee44e3cfdd",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.7298539109139135,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "c76b1526313824964df245d387e60ddc8cfa5ec15eaa44cecda5ca940d41ed36"
+  },
+  {
+   "id": "001_f002640",
+   "file": "001_f002640.jpg",
+   "video": "001",
+   "sourceFrame": 2640,
+   "position": [
+    -18.316816704935178,
+    6.490504085321395,
+    -11.70889349925378
+   ],
+   "e57Quaternion": [
+    -0.015000983242459751,
+    -0.03144808501433215,
+    -0.30196164410000537,
+    0.952683134070879
+   ],
+   "sha256": "0816bc86c031539329a4b1a41f55c90d444099d4a80801eb27bc7f136b0c4171",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.7019322317030854,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "7188d7656e92153b1af17dd73711fbb3368498803e026972d7a24a148994821f"
+  },
+  {
+   "id": "001_f002652",
+   "file": "001_f002652.jpg",
+   "video": "001",
+   "sourceFrame": 2652,
+   "position": [
+    -18.55678569354945,
+    6.5260173669599535,
+    -11.776393653271146
+   ],
+   "e57Quaternion": [
+    -0.001232188271557624,
+    -0.032600422242590875,
+    -0.23696206723242316,
+    0.9709709948678203
+   ],
+   "sha256": "062df2703c5c65f27216a630814d80c24ba0d5ccb87b276d1e96d69a5edc1805",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.7262024455686689,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "2f0d893beae8f57e20da49d00e9eb75683520497afeb72254af6cb501445f057"
+  },
+  {
+   "id": "001_f002664",
+   "file": "001_f002664.jpg",
+   "video": "001",
+   "sourceFrame": 2664,
+   "position": [
+    -18.758036352593304,
+    6.5241493907020125,
+    -11.920631991599347
+   ],
+   "e57Quaternion": [
+    -0.01798389389993158,
+    -0.04507233983813306,
+    -0.27314885510393044,
+    0.960746983704411
+   ],
+   "sha256": "e30fb1574eca4f382e30817a173e6f46572dc53bc3df3df3565ffddc81dfec85",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.7003096143027223,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "39dba1ac2cf4b719c4940e6800cb142f6b10b0e2b9c7fde6f96dcd75266151e1"
+  },
+  {
+   "id": "001_f002676",
+   "file": "001_f002676.jpg",
+   "video": "001",
+   "sourceFrame": 2676,
+   "position": [
+    -19.038884044321456,
+    6.536687196185145,
+    -12.055525861654615
+   ],
+   "e57Quaternion": [
+    0.017555370282099567,
+    -0.05264857966287287,
+    -0.26083372688695594,
+    0.9637871668330107
+   ],
+   "sha256": "b40d79b76df23f758e4bb5f98e3810a75a9fcbd264bf41ee308165bcae9514f4",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.690379012931552,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "e4de814235018c4649eebcaebe74449b61504fb5a21d8448f658325dd1d9b376"
+  },
+  {
+   "id": "001_f002688",
+   "file": "001_f002688.jpg",
+   "video": "001",
+   "sourceFrame": 2688,
+   "position": [
+    -19.337403465744753,
+    6.48751782658527,
+    -12.1487946016302
+   ],
+   "e57Quaternion": [
+    -0.020202451186792463,
+    -0.052626359729644516,
+    -0.2557705662472582,
+    0.9650926093744622
+   ],
+   "sha256": "60dc068115cdde265496aaf84381833868e7ad8c0ef6692b0d9302db0bbb557d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.625674467450808,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "848195cf4ddf680283bbe68a3d874170814866f85fd10990a20106640e3cdc05"
+  },
+  {
+   "id": "001_f002700",
+   "file": "001_f002700.jpg",
+   "video": "001",
+   "sourceFrame": 2700,
+   "position": [
+    -19.666192877015458,
+    6.4985796749135805,
+    -12.18852481853869
+   ],
+   "e57Quaternion": [
+    0.019481176167003966,
+    -0.051620407339851876,
+    -0.24465673015861497,
+    0.9680386881263128
+   ],
+   "sha256": "496d4566adc39e46a8cb43a50c9e69cbeb9e9fd8e7ca102be2675d433baff280",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.6301187083404418,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "83c3512c028d565789c047838926db2135e95482a3ce3cc99fc9cb916a8faf78"
+  },
+  {
+   "id": "001_f002712",
+   "file": "001_f002712.jpg",
+   "video": "001",
+   "sourceFrame": 2712,
+   "position": [
+    -19.960929859249752,
+    6.472955692307609,
+    -12.318368150154779
+   ],
+   "e57Quaternion": [
+    -0.02369391435442262,
+    -0.007743338400266837,
+    -0.26954379635129444,
+    0.9626654564185402
+   ],
+   "sha256": "f128499f6afc9eff4113cb589ac05ca7e3a732b8408b560afddbdbbd11d8808a",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5828675546786384,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "98b72c90fa9e869ad46382dd0a4a3344ccdbad95520bd3ceda68b6fe851ba42d"
+  },
+  {
+   "id": "001_f002724",
+   "file": "001_f002724.jpg",
+   "video": "001",
+   "sourceFrame": 2724,
+   "position": [
+    -20.286857723996977,
+    6.495703702302053,
+    -12.37284844849974
+   ],
+   "e57Quaternion": [
+    -0.007492021753090336,
+    -0.00880494482155428,
+    -0.2048808084651866,
+    0.9787186505218914
+   ],
+   "sha256": "286561bb59823408e0b86be233f1a9dec0898c6c3223350c8fb64ebbb4d7b9ab",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.596541130762506,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "9c54f3292e0eeb6a03e3f2ca7e1e69f6182faf133bb5f11103832ee5784a72e6"
+  },
+  {
+   "id": "001_f002736",
+   "file": "001_f002736.jpg",
+   "video": "001",
+   "sourceFrame": 2736,
+   "position": [
+    -20.614992127436867,
+    6.476175114050125,
+    -12.381315860294992
+   ],
+   "e57Quaternion": [
+    0.022955960525742364,
+    0.013443917416860558,
+    -0.18129901953175903,
+    0.9830681311474053
+   ],
+   "sha256": "b8f3dab22c7b28745c69d2e272ddeb0c05064bd7d0e017463ff8b6b043891b3a",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5756021800297582,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "b484f053bd7b7ced8eadb21e4ef786b9add2eaee53fb0421c973c2dab7fb3cb6"
+  },
+  {
+   "id": "001_f002748",
+   "file": "001_f002748.jpg",
+   "video": "001",
+   "sourceFrame": 2748,
+   "position": [
+    -20.890241908506574,
+    6.489150357274283,
+    -12.417725130215265
+   ],
+   "e57Quaternion": [
+    0.013417736890766346,
+    0.010563285580395649,
+    -0.2321680586537954,
+    0.9725257702885847
+   ],
+   "sha256": "c49afa88db806476b23df413ade782280b9844f569325a0b1b028f401e99afbd",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.582512964657675,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "5dbdfe33d254068b945362ee7f5e18e6d99f2887b9bdf86ade619350e37dc066"
+  },
+  {
+   "id": "001_f002760",
+   "file": "001_f002760.jpg",
+   "video": "001",
+   "sourceFrame": 2760,
+   "position": [
+    -21.15440739960823,
+    6.373676593595818,
+    -12.475543624816265
+   ],
+   "e57Quaternion": [
+    0.0046030651331281135,
+    -0.02502084357616265,
+    -0.20055785472451157,
+    0.9793514772983288
+   ],
+   "sha256": "13253a95d23aa442cc3ee10dd2de7bf975ad78fe2fa42035883ed51317e88e7e",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.4574087451262772,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "eec7222774bd0297c1f7dbf63d04fcf7cf71e5e1a2c1aecbb37e656c6ca92940"
+  },
+  {
+   "id": "001_f002772",
+   "file": "001_f002772.jpg",
+   "video": "001",
+   "sourceFrame": 2772,
+   "position": [
+    -21.424322504564838,
+    6.3654805955372105,
+    -12.507729145806644
+   ],
+   "e57Quaternion": [
+    0.019582997512008697,
+    0.00035889726765988715,
+    -0.20202225523218814,
+    0.979185062075651
+   ],
+   "sha256": "80186bada493fc4a8b855143526637fc4448a7c3ea2dfca7a5558fcfd1a7e786",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.4438518112435785,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "5c3099e72ddcafc5f9e79f7ba41510d97b26e0d28d02572620f86d60fa936d5b"
+  },
+  {
+   "id": "001_f002784",
+   "file": "001_f002784.jpg",
+   "video": "001",
+   "sourceFrame": 2784,
+   "position": [
+    -21.735964674943656,
+    6.357251064356161,
+    -12.55099616666134
+   ],
+   "e57Quaternion": [
+    0.015888109065609137,
+    0.027027116710318714,
+    -0.18177391658019146,
+    0.9828404479892674
+   ],
+   "sha256": "90af3246a88f11a4dba4a317448cae088184b22c4dae2d33ebd8cc248df736f2",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.4284155698722243,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "34328d4b4e15a2fe5b3923bc94e661d635203964c68813f6f8fbbf745029ef22"
+  },
+  {
+   "id": "001_f002796",
+   "file": "001_f002796.jpg",
+   "video": "001",
+   "sourceFrame": 2796,
+   "position": [
+    -22.02177416377836,
+    6.350200881724763,
+    -12.629412975098724
+   ],
+   "e57Quaternion": [
+    -0.0209992964179783,
+    0.007233953963914464,
+    -0.1857504545310651,
+    0.9823459004350253
+   ],
+   "sha256": "a60a46bbd3ca50c8e3d1819f93fdefb930d49437bb71799a2de331fd5840461c",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.4083040023501319,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "b38990c9fd6ff2babfa2e1c16746bfda6f4d140b773ef476c24a62b52225b274"
+  },
+  {
+   "id": "001_f002808",
+   "file": "001_f002808.jpg",
+   "video": "001",
+   "sourceFrame": 2808,
+   "position": [
+    -22.333819163758232,
+    6.353624589519593,
+    -12.689854268676404
+   ],
+   "e57Quaternion": [
+    -0.025600154003388338,
+    0.021435694927415618,
+    -0.16277482721437025,
+    0.9860981182029066
+   ],
+   "sha256": "102336364123b2a611d9f267d9a4d25bf52e656a2c644e3c8199649d5b64e1f7",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.4016603914866188,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "7d77537528d275afee47d35005bbf9318dabaad7cc27463f60899344917020b2"
+  },
+  {
+   "id": "001_f002820",
+   "file": "001_f002820.jpg",
+   "video": "001",
+   "sourceFrame": 2820,
+   "position": [
+    -22.660536305520523,
+    6.333590231240528,
+    -12.690664748332066
+   ],
+   "e57Quaternion": [
+    -0.029801291590524942,
+    0.010102615837044018,
+    -0.1179148045700942,
+    0.9925250218689613
+   ],
+   "sha256": "14083991a5698ea708d6d3941dbb31412b741b7c39fe61ddea252aa3a128615c",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.3814910368089546,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "32eff53c7a33d342ee6f20105b280ec97832ee4c3dcf0c4d18482600760ebcf1"
+  },
+  {
+   "id": "001_f002832",
+   "file": "001_f002832.jpg",
+   "video": "001",
+   "sourceFrame": 2832,
+   "position": [
+    -22.986499763743012,
+    6.351075281727501,
+    -12.662308692459542
+   ],
+   "e57Quaternion": [
+    -0.030045542336109936,
+    0.008689331532173869,
+    -0.0991338566767488,
+    0.9945824447292677
+   ],
+   "sha256": "e7e719deffc90239a2ca0022819dd96583fbb608b789a45ab2ca1b85ea395c3d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.4036991736738784,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "2c01d5fe62786580aba1954184f8e65c28bcad293ab7fa0e2b82f04af003fc4e"
+  },
+  {
+   "id": "001_f002844",
+   "file": "001_f002844.jpg",
+   "video": "001",
+   "sourceFrame": 2844,
+   "position": [
+    -23.29381724241883,
+    6.328428623738777,
+    -12.711784871722779
+   ],
+   "e57Quaternion": [
+    -0.04686154425214798,
+    0.024732928086179207,
+    -0.11324571885147976,
+    0.9921530552794763
+   ],
+   "sha256": "35e194ed34850a7b6700639fb3d0f35006408472731041aa0a1cf7352cd54ea3",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.3728115857983667,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "3555e7d4d3de08ff58528e2bf32d65f39845fed6576fc352046f764ca5a6f77d"
+  },
+  {
+   "id": "001_f002856",
+   "file": "001_f002856.jpg",
+   "video": "001",
+   "sourceFrame": 2856,
+   "position": [
+    -23.624419071555987,
+    6.352846008873495,
+    -12.70316658680097
+   ],
+   "e57Quaternion": [
+    -0.016204503528747614,
+    0.013450315760570842,
+    -0.036390603706423726,
+    0.9991157225432947
+   ],
+   "sha256": "4f1b218d1de11879b5f73664bd2e6f32203a8d404467b56d28384efed4de2001",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.3986644633830405,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "f5ed8e5cc77ded0ba96b414f339a5c4303f6647cb44d17698b4f39d5bd06f518"
+  },
+  {
+   "id": "001_f002868",
+   "file": "001_f002868.jpg",
+   "video": "001",
+   "sourceFrame": 2868,
+   "position": [
+    -23.94380150725828,
+    6.341653997855133,
+    -12.662730092517037
+   ],
+   "e57Quaternion": [
+    -0.03604583988422555,
+    0.005333368691972689,
+    -0.011335222189038641,
+    0.9992716174010755
+   ],
+   "sha256": "765386591528017a09926f6505ca1ecb2877d90f11ba5aeae4625de3f27ad529",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.3942076998963921,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "9cf776e3d139cc32a07eb38b1c00a455ed3f85ebc9dceb8cbc388660366f146f"
+  },
+  {
+   "id": "001_f002880",
+   "file": "001_f002880.jpg",
+   "video": "001",
+   "sourceFrame": 2880,
+   "position": [
+    -24.23778050161494,
+    6.331001197062692,
+    -12.627961817621161
+   ],
+   "e57Quaternion": [
+    -0.026295059167506792,
+    -0.00225620253892806,
+    -0.02740391503359262,
+    0.9992759903321566
+   ],
+   "sha256": "97371294d3ca236224086c583e3a59fe12d8f2429061df1ed506b88ce49adc54",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.3893460276827572,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "bf9ce5a829c266c863641efa3ac3819aefb38b3acb930fe2a0f7b13dfa76549c"
+  },
+  {
+   "id": "001_f002892",
+   "file": "001_f002892.jpg",
+   "video": "001",
+   "sourceFrame": 2892,
+   "position": [
+    -24.546665784755884,
+    6.351835550704668,
+    -12.62792990668292
+   ],
+   "e57Quaternion": [
+    -0.013532854718062082,
+    0.018313013037954646,
+    0.006652899638097765,
+    0.9997185775622343
+   ],
+   "sha256": "448fda0bc3dbdd858ef43daa3e504235bc3d3bf72204631117e97e12668ae518",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.410185696525069,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "8049d3c40e04a7f41054d2bae22037f0d42cf05eee5d35a8da7daaac2279418e"
+  },
+  {
+   "id": "001_f002904",
+   "file": "001_f002904.jpg",
+   "video": "001",
+   "sourceFrame": 2904,
+   "position": [
+    -24.8493517956803,
+    6.339703932742494,
+    -12.613112996210068
+   ],
+   "e57Quaternion": [
+    -0.04813596345344306,
+    0.016490574228117002,
+    0.018903547996050145,
+    0.9985257362017249
+   ],
+   "sha256": "9a795d59f3705bcdf197202496fad1bb386d3255a48a386e88f531e16bf9f757",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.4005220363188071,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "861fa1ccc7919fc9b1a875c25dc4f14707a589412878275f4fd92edbbb003c15"
+  },
+  {
+   "id": "001_f002916",
+   "file": "001_f002916.jpg",
+   "video": "001",
+   "sourceFrame": 2916,
+   "position": [
+    -25.168206274101532,
+    6.428891687829141,
+    -12.536949345099657
+   ],
+   "e57Quaternion": [
+    -0.008836300816878419,
+    -0.03332448090868656,
+    0.03967282186623825,
+    0.9986177777133802
+   ],
+   "sha256": "5f7d9b235901bd5c37254b4847c7c3ddcf0ff6020ce1a2895ef869419325a5f6",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5023958823298003,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "c9791d09112077d8bf4638a53c3a7d0f869bf3445f7958a6ad0671a71783f8e8"
+  },
+  {
+   "id": "001_f002928",
+   "file": "001_f002928.jpg",
+   "video": "001",
+   "sourceFrame": 2928,
+   "position": [
+    -25.475453939336415,
+    6.452030547729282,
+    -12.509200030783637
+   ],
+   "e57Quaternion": [
+    0.004111985020002544,
+    -0.0472195865214286,
+    0.00949922130661885,
+    0.9988309001139826
+   ],
+   "sha256": "fe2ef892d471cca0e2b7326d213cd911f67c02dc701cf53a01757844e89c880c",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5301567675578873,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "08e7075e996254465a582ce3c43d81874d93eaa64192a3a1e8ed7b235ef655a7"
+  },
+  {
+   "id": "001_f002940",
+   "file": "001_f002940.jpg",
+   "video": "001",
+   "sourceFrame": 2940,
+   "position": [
+    -25.763365163506883,
+    6.4774323818539035,
+    -12.47722764804232
+   ],
+   "e57Quaternion": [
+    -0.0007826895123547005,
+    0.012338060018542069,
+    0.009189266800387352,
+    0.9998813514851537
+   ],
+   "sha256": "5b01daa7ddef3de8aae0dd4adb17a1aded5bc609bef1b01306184facd14cec06",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5608840364353194,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "8605139ebcd1b8c19d7ce0d2b5bef5343ad8bc96c9b8a17bf0872cd4584a4576"
+  },
+  {
+   "id": "001_f002952",
+   "file": "001_f002952.jpg",
+   "video": "001",
+   "sourceFrame": 2952,
+   "position": [
+    -26.090656217458857,
+    6.4539497506272205,
+    -12.393578779826756
+   ],
+   "e57Quaternion": [
+    -0.010857016088461924,
+    -0.0033037626561348687,
+    0.011819942788275284,
+    0.9998657406404365
+   ],
+   "sha256": "c880a1a163f4d81ef220af507d2a189d9814b275e370c51950a54bb7854308d7",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5513342607431335,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "963b9744b60fd0d750936233cfd89f0397363f18012470273c444ea15b68c09c"
+  },
+  {
+   "id": "001_f002964",
+   "file": "001_f002964.jpg",
+   "video": "001",
+   "sourceFrame": 2964,
+   "position": [
+    -26.393809180139318,
+    6.4619147766971645,
+    -12.31570797498619
+   ],
+   "e57Quaternion": [
+    -0.007775683521889002,
+    -0.008637639725708272,
+    0.013319729846804202,
+    0.9998437451534837
+   ],
+   "sha256": "267baf4c8b1e36e1004104bc95da59935564a23a864b9d1a3ef03ced4a0ee949",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.572269727386196,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "76c7cf7b7ece4aacaed4311b1eea0ce4a8f756148c4d7f3b196fe8882810d60a"
+  },
+  {
+   "id": "001_f002976",
+   "file": "001_f002976.jpg",
+   "video": "001",
+   "sourceFrame": 2976,
+   "position": [
+    -26.730077035428625,
+    6.440364397911361,
+    -12.28190729947413
+   ],
+   "e57Quaternion": [
+    -0.019758881165691303,
+    0.002186958524164754,
+    -0.0007534260938892772,
+    0.9998020985058067
+   ],
+   "sha256": "b9e2405d6a96c6486c386257af1aebcc58fa3e7e0b9f6f2bfc17ce7c79af0fec",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5563493103550972,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "280b96d5a876df746e0d2da5ccc6e4bb625f7f577bf54954a0f5b3d452793bd4"
+  },
+  {
+   "id": "001_f002988",
+   "file": "001_f002988.jpg",
+   "video": "001",
+   "sourceFrame": 2988,
+   "position": [
+    -27.073867833752608,
+    6.424345093295711,
+    -12.163196085711004
+   ],
+   "e57Quaternion": [
+    0.004693127636708745,
+    -0.038380966866569506,
+    0.02891285082587244,
+    0.9988337814634094
+   ],
+   "sha256": "94135cb1a68e28c9aec31daf0a3a5e86a7bb09016741c0fcc3bd8a617451b29a",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5601029713153123,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "16a364b6eb39317a0cd57b062f34fcedc74783cd23a25192b056fa8ba221bede"
+  },
+  {
+   "id": "001_f003000",
+   "file": "001_f003000.jpg",
+   "video": "001",
+   "sourceFrame": 3000,
+   "position": [
+    -27.380426906174446,
+    6.415118535018981,
+    -12.02552543997616
+   ],
+   "e57Quaternion": [
+    0.016806641915390143,
+    -0.055547165291079795,
+    0.007585649903203645,
+    0.998285784297863
+   ],
+   "sha256": "03e16cfc14daf36af1374e21b41aa1bfdc8d1cd4701e066717ce68334ea9dc9b",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5738073296102373,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "0d1d851c39b9eea88fec1ae24e4ecc3890e89eb340fb93c5ee993862a741c2bb"
+  },
+  {
+   "id": "001_f003012",
+   "file": "001_f003012.jpg",
+   "video": "001",
+   "sourceFrame": 3012,
+   "position": [
+    -27.601245063773945,
+    6.407203110073752,
+    -11.975563881964584
+   ],
+   "e57Quaternion": [
+    -0.004061820092476574,
+    -0.03494574329624172,
+    -0.019606921812502585,
+    0.9991886034478416
+   ],
+   "sha256": "728b322730a17434b623dc22b511fd8d4297fee7cda0f7f74fccadd79f664278",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5742136809771488,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "cc75a3e7bb48d3a7af8a9460a5d9d8971c409e6676c0a7e642f2e3d9daa52cd9"
+  },
+  {
+   "id": "001_f003024",
+   "file": "001_f003024.jpg",
+   "video": "001",
+   "sourceFrame": 3024,
+   "position": [
+    -27.871936181436766,
+    6.424106274940108,
+    -11.941223738306471
+   ],
+   "e57Quaternion": [
+    -0.017425034317094162,
+    0.003734177990999138,
+    -0.06754452972765108,
+    0.9975570964098497
+   ],
+   "sha256": "859a17d1ccf03d7ea91d067d75da8f7ad259432de0e271525dd55097c1f467d4",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5968366633476627,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "a3fe6179750e7e133281d4df45eabcc072c8cf84c8d22e905388d02c6100693d"
+  },
+  {
+   "id": "001_f003036",
+   "file": "001_f003036.jpg",
+   "video": "001",
+   "sourceFrame": 3036,
+   "position": [
+    -28.143999865462128,
+    6.4064343452438415,
+    -11.914104909615155
+   ],
+   "e57Quaternion": [
+    -0.0033830040604191903,
+    -0.020256918858857664,
+    -0.18757647513764444,
+    0.9820352735501967
+   ],
+   "sha256": "41696ba5c1e71714acf21dd26e71051136a19bd1a47d747b93e65b05554de2cf",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5836817430321704,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "c9b25797acfaf81737ef797210b204867bf93525d8449f4e8b03212d2fd906ca"
+  },
+  {
+   "id": "001_f003048",
+   "file": "001_f003048.jpg",
+   "video": "001",
+   "sourceFrame": 3048,
+   "position": [
+    -28.39113570803166,
+    6.4216137953080255,
+    -11.932463718810714
+   ],
+   "e57Quaternion": [
+    -0.02136475753151026,
+    -0.022195934492530826,
+    -0.3245908479391814,
+    0.945352669146148
+   ],
+   "sha256": "4dfa125d63391a2420d50a1040ccd226eda36f22903340aa7b9c9116322f699c",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5958032839845373,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "8e142565b1a733f1f7be8231b5648e870fc2804d24e9c3986281234e7514a95b"
+  },
+  {
+   "id": "001_f003060",
+   "file": "001_f003060.jpg",
+   "video": "001",
+   "sourceFrame": 3060,
+   "position": [
+    -28.60059395951429,
+    6.3901660041004975,
+    -12.02118905565212
+   ],
+   "e57Quaternion": [
+    -0.017276139697276937,
+    -0.013435123169988395,
+    -0.4348720505338832,
+    0.900226267183436
+   ],
+   "sha256": "7064f966f802f391539cb0d324ef0a2ff395ec26ca2a8e728be3d343c85cbf17",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5495770824194057,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "c365ba10ef75df87304d97e8986122345974475ac986c3f1ecd4783af45f4de3"
+  },
+  {
+   "id": "001_f003072",
+   "file": "001_f003072.jpg",
+   "video": "001",
+   "sourceFrame": 3072,
+   "position": [
+    -28.78892871015158,
+    6.404578566525151,
+    -12.133911296937386
+   ],
+   "e57Quaternion": [
+    -0.02677888791846783,
+    0.00510001424186707,
+    -0.4773214098533652,
+    0.878305842353436
+   ],
+   "sha256": "5a26106e454dd1e474b1d96c6bf9baa0b52413e609cfd285db031bc1cf759d92",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5452142240060311,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "3da80a94cf0d48e20b5200bf96a39816af1d96c67f16dce4a1aa1b8e4299fd34"
+  },
+  {
+   "id": "001_f003084",
+   "file": "001_f003084.jpg",
+   "video": "001",
+   "sourceFrame": 3084,
+   "position": [
+    -28.997542783037805,
+    6.403091803437005,
+    -12.215494262614003
+   ],
+   "e57Quaternion": [
+    -0.0014024335826709794,
+    0.0010154804633165013,
+    -0.5887537608114011,
+    0.8083105907446138
+   ],
+   "sha256": "9fa331307c00abf84c7529e7c3c2039ee2b5ddf06b84a40b715edf499c26e3b0",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5301387095205685,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "4a7849dea332dbdbecfacd04aa817a849f792d19078dcaf4a3ef4806ce007aee"
+  },
+  {
+   "id": "001_f003096",
+   "file": "001_f003096.jpg",
+   "video": "001",
+   "sourceFrame": 3096,
+   "position": [
+    -29.148720950876754,
+    6.422202389246092,
+    -12.298644610691582
+   ],
+   "e57Quaternion": [
+    -0.01906544744821115,
+    0.026218113258474025,
+    -0.7219721298742285,
+    0.6911623274858343
+   ],
+   "sha256": "448622062a348e63042f3c2a70fe424cd9005e7ae85141fc3c3d839e8d6d5cc7",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5353994750975097,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "4916f77b213c4483d97f54021e20cea47396df4b41dd60a975fc16c496c32fe2"
+  },
+  {
+   "id": "001_f003108",
+   "file": "001_f003108.jpg",
+   "video": "001",
+   "sourceFrame": 3108,
+   "position": [
+    -29.242366946467996,
+    6.397069285948426,
+    -12.481465199849833
+   ],
+   "e57Quaternion": [
+    -0.047463375137928046,
+    0.02551798592590328,
+    -0.8474574743854735,
+    0.5281210936167919
+   ],
+   "sha256": "4a55cece40a8c20bbd1f9bda7aefe60a8d6cd9c081424ffd6fea9fb18849e80e",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.479815118700886,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "855441b364b838392d6ff0ce1595604114f35d7a4017e0151125af620b69a710"
+  },
+  {
+   "id": "001_f003120",
+   "file": "001_f003120.jpg",
+   "video": "001",
+   "sourceFrame": 3120,
+   "position": [
+    -29.35559257694835,
+    6.403329416391866,
+    -12.737295104434523
+   ],
+   "e57Quaternion": [
+    -0.04652981261748498,
+    0.00889125539237914,
+    -0.863170405969799,
+    0.5026855601399962
+   ],
+   "sha256": "76c7ceab47b2d9c615de343876b7f658b037bd86e7cb20c7b8a7359fd4543d2e",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.4434633025869967,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "1302d1aa13b621fa16e70c8a11793779126c66a144f5c5aa93477817ea4ee6cb"
+  },
+  {
+   "id": "001_f003132",
+   "file": "001_f003132.jpg",
+   "video": "001",
+   "sourceFrame": 3132,
+   "position": [
+    -29.472238784154417,
+    6.3936348382057835,
+    -12.977406863346575
+   ],
+   "e57Quaternion": [
+    -0.046960880929794106,
+    -0.0005198588733680466,
+    -0.8835503264711035,
+    0.46597556373897525
+   ],
+   "sha256": "b9c9edd4444728a6908c76e49576a0d6806b9fb069d6ae846305bb3416d63b28",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.3937748485670767,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "160df4c31b5b4edac06e29bdd373343e9c09c4bf0945644b3b55ae69ab4dd9e2"
+  },
+  {
+   "id": "001_f003144",
+   "file": "001_f003144.jpg",
+   "video": "001",
+   "sourceFrame": 3144,
+   "position": [
+    -29.612999626366868,
+    6.418178395331291,
+    -13.257952400557278
+   ],
+   "e57Quaternion": [
+    -0.04949608215132216,
+    -0.05124265014057502,
+    -0.9404799892456519,
+    0.33229763539143453
+   ],
+   "sha256": "588f6a9dcd8f978e9a6f295f18a78c0f5be285dd5141e903f3d6fae4c9fcb013",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.371589734711253,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "86573568dc4ca80afd2b0bb2f07b1fa3f7302d53ff491ed7e474612a21b2e9e3"
+  },
+  {
+   "id": "001_f003156",
+   "file": "001_f003156.jpg",
+   "video": "001",
+   "sourceFrame": 3156,
+   "position": [
+    -29.726049571643816,
+    6.426398953050622,
+    -13.508585495495474
+   ],
+   "e57Quaternion": [
+    -0.005289209245047326,
+    0.0006280381413990067,
+    -0.942986751640324,
+    0.3327876440982823
+   ],
+   "sha256": "d16ebbc5471d9010285d415ec021f08b9a85f6ba2a36ce40bb111e038d3df0d3",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.3380639451286847,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "95907bb7261aec41a65b77e7a9cb11d9682af993fb53a04223a9d1b63aeb18df"
+  },
+  {
+   "id": "001_f003168",
+   "file": "001_f003168.jpg",
+   "video": "001",
+   "sourceFrame": 3168,
+   "position": [
+    -29.818292221698982,
+    6.55059375345262,
+    -13.799889579692628
+   ],
+   "e57Quaternion": [
+    0.0067593082777688196,
+    -0.0006447464447654346,
+    -0.9503464993596685,
+    0.31111963488094346
+   ],
+   "sha256": "33d3e57d53fcd854e4a36c61203bf02510bdac0635be58b6ab89b49759e6e2f6",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.413738092372907,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "6c0f191de35cd4589bc0f393800efe1bd56d79b9877005760f83b794febd44d3"
+  },
+  {
+   "id": "001_f003180",
+   "file": "001_f003180.jpg",
+   "video": "001",
+   "sourceFrame": 3180,
+   "position": [
+    -29.90486547789498,
+    6.615678931223571,
+    -13.96962917609803
+   ],
+   "e57Quaternion": [
+    -7.31928521091129e-05,
+    0.034628001160827745,
+    -0.9490379542786356,
+    0.3132536632140711
+   ],
+   "sha256": "a877343746c3cf959d8fb133b7a49202842c166a25487225108176d2e1baf96c",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.4505508341187134,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "810efd22d4bf9fe662900d5de11d9c1d171e4684f8a0735f54ab732344caf549"
+  },
+  {
+   "id": "001_f003192",
+   "file": "001_f003192.jpg",
+   "video": "001",
+   "sourceFrame": 3192,
+   "position": [
+    -29.97367645984284,
+    6.74006457944444,
+    -14.116893423688515
+   ],
+   "e57Quaternion": [
+    0.002197327962317784,
+    0.05641123282134486,
+    -0.9661934565910645,
+    0.2515614219271563
+   ],
+   "sha256": "c5434acd785e3248c53d0ff493edf37d9b09b91af8fa66bbec33d7b75799131c",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5504076210310576,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "199268a6830be53b41c07c525611d9765a7200adc1f6b260d5d72d74439b526a"
+  },
+  {
+   "id": "001_f003204",
+   "file": "001_f003204.jpg",
+   "video": "001",
+   "sourceFrame": 3204,
+   "position": [
+    -29.994006540130833,
+    6.761068294356863,
+    -14.35578708764927
+   ],
+   "e57Quaternion": [
+    -0.030367990530151837,
+    0.06967460603110337,
+    -0.9770913607538135,
+    0.19878558088008344
+   ],
+   "sha256": "8ac48c684ae21d739842517133099de53ebb766b3dc7472333d50a8032800465",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5316203503739638,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "7dd6dd041656bd68c5e468839e4cd525e4fb024931119bc6267de3f6993d58b1"
+  },
+  {
+   "id": "001_f003216",
+   "file": "001_f003216.jpg",
+   "video": "001",
+   "sourceFrame": 3216,
+   "position": [
+    -30.033849909313084,
+    6.8721470334586945,
+    -14.58409558757458
+   ],
+   "e57Quaternion": [
+    -0.019075979767955803,
+    0.03691840761312447,
+    -0.9765798923010537,
+    0.2111038894205081
+   ],
+   "sha256": "19f730dbd2de3c5417685b81df2f4866319d49828970bff17348831eb1e2d58d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.6239904859123078,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "8e7a67c2a3bb6371ff32f85a14c95c0ebaba53b42dac75505dc812a50b7f8ee9"
+  },
+  {
+   "id": "001_f003228",
+   "file": "001_f003228.jpg",
+   "video": "001",
+   "sourceFrame": 3228,
+   "position": [
+    -30.088755544466157,
+    6.863682016019398,
+    -14.828096151586069
+   ],
+   "e57Quaternion": [
+    -0.016464378287620592,
+    0.021831624113923465,
+    -0.9733763950426426,
+    0.22757569731836452
+   ],
+   "sha256": "515c322145054aa0d1a3b266d3b9d798987227dacd453e612be8466037c71171",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.6155254684730114,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "18f6428692563bbea6115364e5ff86387a712120347b5cc0112e7f71c4753317"
+  },
+  {
+   "id": "001_f003240",
+   "file": "001_f003240.jpg",
+   "video": "001",
+   "sourceFrame": 3240,
+   "position": [
+    -30.140559991193136,
+    6.885706189570273,
+    -15.112828469448601
+   ],
+   "e57Quaternion": [
+    -0.01727626241189976,
+    0.04229983628622973,
+    -0.9823271417199901,
+    0.18150934203910238
+   ],
+   "sha256": "7883218bf3c485ff41e8ba382dd1a2a38934c1e1d68f520fc84e9e5b6ffc02ab",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.6375496420238864,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "82474b4da034e01c9b16e7ceb7e41c7e90ccd68fed7e2799db8c8478612330f9"
+  },
+  {
+   "id": "001_f003252",
+   "file": "001_f003252.jpg",
+   "video": "001",
+   "sourceFrame": 3252,
+   "position": [
+    -30.16187373244943,
+    6.869992219739366,
+    -15.425025060603147
+   ],
+   "e57Quaternion": [
+    -0.016490016117289612,
+    0.020654007349939087,
+    -0.9847283203115309,
+    0.17208029092627466
+   ],
+   "sha256": "7a513b21c99c936f99962578fe82cb5de4d5e3175720ea44b90a836c19e3c1b8",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.6218356721929794,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "49ef8288ffc6ebe5db7babd44d125c58366d1a3f4f50b8ef8fe546db9910d85c"
+  },
+  {
+   "id": "001_f003264",
+   "file": "001_f003264.jpg",
+   "video": "001",
+   "sourceFrame": 3264,
+   "position": [
+    -30.164353124032445,
+    6.946371344415946,
+    -15.745914975409658
+   ],
+   "e57Quaternion": [
+    -0.0029575849491493365,
+    0.03215191405282588,
+    -0.9954180413034887,
+    0.09000238975457543
+   ],
+   "sha256": "72f362e81bf8cd704404f5746873bfb673ae2a495a6565352a4a89957e323bc8",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.698214796869559,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "d84d1fa4311eabff2d5e449deed2b8ed80e3a7771472b319edabce0daa603a30"
+  },
+  {
+   "id": "001_f003276",
+   "file": "001_f003276.jpg",
+   "video": "001",
+   "sourceFrame": 3276,
+   "position": [
+    -30.17321783062183,
+    7.047227557605137,
+    -15.917955859077482
+   ],
+   "e57Quaternion": [
+    0.006751674510562556,
+    0.03679624010531865,
+    -0.9957237570049048,
+    0.08446686534643304
+   ],
+   "sha256": "e1aeda7c38fc578da6562ecdd3887276b1ac8fedf98ef351692f074ac4b64994",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.79907101005875,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "a91fa45fb3c73848e775b6a2acf7aaaae58a930b8bdc0fde952e1d6b7b9d9327"
+  },
+  {
+   "id": "001_f003288",
+   "file": "001_f003288.jpg",
+   "video": "001",
+   "sourceFrame": 3288,
+   "position": [
+    -30.188511599185198,
+    7.0710275142615595,
+    -16.133282509534688
+   ],
+   "e57Quaternion": [
+    -0.01590921650928127,
+    0.02776445769547897,
+    -0.9981913245090558,
+    0.05089313700091279
+   ],
+   "sha256": "f65d32a003f4aaae21fa7d720a4cc69463e5f2b60c696ce0ccb72d750df6bc25",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.8221242397254267,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "00a22dc58b3116a5cd2c4ca45d8f1d79651798d279b713c7b8702522234cd747"
+  },
+  {
+   "id": "001_f003300",
+   "file": "001_f003300.jpg",
+   "video": "001",
+   "sourceFrame": 3300,
+   "position": [
+    -30.23557653920252,
+    7.202362677448665,
+    -16.30964095564714
+   ],
+   "e57Quaternion": [
+    -0.0034340316235210167,
+    -0.04614834335046894,
+    0.9980893339841405,
+    0.04094165629173938
+   ],
+   "sha256": "f70250d60e6f8367e3e1ef463d01c3fc1e0d9aaba9fab524d28694547e8385fc",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.9534594029125323,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "b08621cf3aacec5f947dc7b91d9117f8520e4b0d52846f1c8c78030636b628d1"
+  },
+  {
+   "id": "001_f003312",
+   "file": "001_f003312.jpg",
+   "video": "001",
+   "sourceFrame": 3312,
+   "position": [
+    -30.236198215623467,
+    7.196876817745243,
+    -16.502923775434677
+   ],
+   "e57Quaternion": [
+    0.0020024420711561852,
+    -0.04287983323860899,
+    0.99862964854471,
+    0.0299355169430842
+   ],
+   "sha256": "39faddaaaf47c9f0f38deff75f2ebc05f0535bab11faa260464eee8fc74183ca",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.9479735432091099,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "788b397031c6b3a6e77acd857baf8155bc13aae69538837d9aafb5a8cab49b2b"
+  },
+  {
+   "id": "001_f003324",
+   "file": "001_f003324.jpg",
+   "video": "001",
+   "sourceFrame": 3324,
+   "position": [
+    -30.190783344173937,
+    7.200327368907724,
+    -16.771694012961675
+   ],
+   "e57Quaternion": [
+    -0.03268401865180629,
+    0.02896915930516854,
+    -0.9987531158965731,
+    0.02418173320518228
+   ],
+   "sha256": "a8282bbf0ff5077df279bae31e131bd2e23ff66d74bfa78271beab57bfe695d5",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.9514240943715908,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "c5a45a2b668711362f73407fa99f1cffe0fa539b9d00ec6a3f7454ada5b9ee27"
+  },
+  {
+   "id": "001_f003336",
+   "file": "001_f003336.jpg",
+   "video": "001",
+   "sourceFrame": 3336,
+   "position": [
+    -30.212880094317313,
+    7.190266639988667,
+    -17.058532829771778
+   ],
+   "e57Quaternion": [
+    -0.0265780890277609,
+    -0.012555328153320574,
+    -0.996228037736595,
+    0.08164352850096751
+   ],
+   "sha256": "cfe7646f3904506b491e7899906c44ea2ea28ff6f699bcceda5258cfee6f1066",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.941363365452534,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "8ee41874f8ca57909cbd0c0e1d9bef5d1c1beb301a5d6765b1543a546a88c86b"
+  },
+  {
+   "id": "001_f003348",
+   "file": "001_f003348.jpg",
+   "video": "001",
+   "sourceFrame": 3348,
+   "position": [
+    -30.261493436415286,
+    7.203486467127999,
+    -17.32892198843583
+   ],
+   "e57Quaternion": [
+    -0.007449480034483389,
+    -0.003993245483472389,
+    -0.996899151855471,
+    0.07823452094547172
+   ],
+   "sha256": "b140ba19607251e35cc74f4a963469d90ce319e5d8b0fbc99d7b4aceb6eb9e3d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.9545831925918664,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "a7a2cd0b8cf56625642ad3c77d764803f897e6d5a11345e2467137041eebaf8a"
+  },
+  {
+   "id": "001_f003360",
+   "file": "001_f003360.jpg",
+   "video": "001",
+   "sourceFrame": 3360,
+   "position": [
+    -30.239707853873206,
+    7.189089151412406,
+    -17.59438555352482
+   ],
+   "e57Quaternion": [
+    -0.025549648796099854,
+    -0.001621088137654839,
+    -0.9977778521998601,
+    0.061513780399841934
+   ],
+   "sha256": "86b976f711e54daebb3ed3bdaaaafbae1d4012930311acdb7011175a4a29ef77",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.9401858768762734,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "fa0bdef223ba9dfc16be8883989c922e2037f44b3f3fc33d8d6995e5530e8ffa"
+  },
+  {
+   "id": "001_f003372",
+   "file": "001_f003372.jpg",
+   "video": "001",
+   "sourceFrame": 3372,
+   "position": [
+    -30.222936513485315,
+    7.204169825363125,
+    -17.863506181331182
+   ],
+   "e57Quaternion": [
+    -0.01190025424073662,
+    0.009447296935242254,
+    -0.9975830669259792,
+    0.06780233854507191
+   ],
+   "sha256": "7aca72faf772f554aede6f26437765ffc1fc15e0543e232cee0b9d3615310f46",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.955266550826992,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "1e82b5ec9d2423ae771c777e708f20f84e0b54e8777d5238371278a22436206f"
+  },
+  {
+   "id": "001_f003384",
+   "file": "001_f003384.jpg",
+   "video": "001",
+   "sourceFrame": 3384,
+   "position": [
+    -30.20842166761487,
+    7.196317865173301,
+    -18.102305487649318
+   ],
+   "e57Quaternion": [
+    -0.0324487374312839,
+    0.016586824880478655,
+    -0.9988868081231818,
+    0.029951648318282915
+   ],
+   "sha256": "408828b5928df3dfc7c1f498d1a3c1e9d7065cb90540906c0a909b4e63f94133",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.9474145906371678,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "ff47780ce239700cdd65c31e9c0a7846609e4c94ff6f3219e7628781e9e1adcb"
+  },
+  {
+   "id": "001_f003396",
+   "file": "001_f003396.jpg",
+   "video": "001",
+   "sourceFrame": 3396,
+   "position": [
+    -30.19409953217346,
+    7.218132370666006,
+    -18.31424873942151
+   ],
+   "e57Quaternion": [
+    0.022461733627232475,
+    -0.0390959473057664,
+    0.9919438368824903,
+    0.1183824391435122
+   ],
+   "sha256": "2b6b8e7924d84b82fe949f1538f0f461470592b0781ec5336a6a44113f0d5d56",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.9692290961298733,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "868b485aa1e45acd407471eebd1265b454935c81c77875e01522218ee12be6d1"
+  },
+  {
+   "id": "001_f003408",
+   "file": "001_f003408.jpg",
+   "video": "001",
+   "sourceFrame": 3408,
+   "position": [
+    -30.09550555988462,
+    7.217404343506748,
+    -18.493622017012857
+   ],
+   "e57Quaternion": [
+    -0.000569920249183183,
+    -0.011233735488883794,
+    0.9758746089788658,
+    0.21804179858050457
+   ],
+   "sha256": "f30668592dc7c4edf69ab14d424dcdc2a0547fb3a324f678ede45e628e5dc1aa",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.9685010689706148,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "54593f6a6d9a8e37f3b013670c5dbadbcf3bc5cd8a1c1934ede62c450503c87b"
+  },
+  {
+   "id": "001_f003420",
+   "file": "001_f003420.jpg",
+   "video": "001",
+   "sourceFrame": 3420,
+   "position": [
+    -29.968359743552192,
+    7.233043581389082,
+    -18.584594054806544
+   ],
+   "e57Quaternion": [
+    0.006741712142513073,
+    -0.02522826182643457,
+    0.9611586308024804,
+    0.2747583857801353
+   ],
+   "sha256": "d50197636479263ae7045aaa87eb82141736e6298d3770a9739dea398ea6960d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.9841403068529493,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "7f97de9f9095d4f853662edd27d8ab694e256f4afe8d320216f8ef6086935fac"
+  },
+  {
+   "id": "001_f003432",
+   "file": "001_f003432.jpg",
+   "video": "001",
+   "sourceFrame": 3432,
+   "position": [
+    -29.826894818211976,
+    7.2247155468355535,
+    -18.710524627692813
+   ],
+   "e57Quaternion": [
+    0.040294776941831256,
+    -0.001265888022160461,
+    0.954230115915404,
+    0.29634374357964477
+   ],
+   "sha256": "954778d83de1efcbea2b40869ecbe7a739fbac5a5ac717a53cad3cb95d6680d6",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.9758122722994207,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "b87ba24d6a3fb8be367d23172774348086d95a5ae5ff5b51f262994f51eb6ce4"
+  },
+  {
+   "id": "001_f003444",
+   "file": "001_f003444.jpg",
+   "video": "001",
+   "sourceFrame": 3444,
+   "position": [
+    -29.697091531121508,
+    7.3136077865365525,
+    -18.904461033578237
+   ],
+   "e57Quaternion": [
+    -0.016987178468965768,
+    -0.0004922288359577465,
+    0.9476067205121278,
+    0.31898698518699287
+   ],
+   "sha256": "ed101271075972eee90fd669f252c419374de571d39dde9790d1d319118c7cc1",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.9100500091317674,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "074abf23c3ac8cebbc5c100168248b142de95f70725fe3d2ae738f0220ef99cb"
+  },
+  {
+   "id": "001_f003456",
+   "file": "001_f003456.jpg",
+   "video": "001",
+   "sourceFrame": 3456,
+   "position": [
+    -29.589935621753924,
+    7.444113384163314,
+    -18.98756191647902
+   ],
+   "e57Quaternion": [
+    -0.052806357272270565,
+    -0.016551242848033207,
+    0.8950367494020974,
+    0.4425457741426824
+   ],
+   "sha256": "12038276d5c77e13e690b4802eb0b181d03d2966a87d52ad4c41bb7da097fdb9",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.040555606758529,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "c7552429b4aaaf1dd0ffed017228a1d0ea360bc38fce03efe963ea357092c06e"
+  },
+  {
+   "id": "001_f003468",
+   "file": "001_f003468.jpg",
+   "video": "001",
+   "sourceFrame": 3468,
+   "position": [
+    -29.360926312885407,
+    7.434850964250504,
+    -19.03103093199888
+   ],
+   "e57Quaternion": [
+    -0.028599873040362492,
+    -0.03208423750994091,
+    0.83709676795609,
+    0.5453637777144253
+   ],
+   "sha256": "34d9e55dd89b4351e9c1dbb3170d972d34527346c0df6809c462b40a2f0476dc",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.031293186845719,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "0979214268c5e6d76fcad97ca15f84e0c3e7c81c7e51d2c1c3b22b2ba5cee581"
+  },
+  {
+   "id": "001_f003480",
+   "file": "001_f003480.jpg",
+   "video": "001",
+   "sourceFrame": 3480,
+   "position": [
+    -29.13967335600813,
+    7.453587999669549,
+    -19.103948260829206
+   ],
+   "e57Quaternion": [
+    -0.024312598587114525,
+    -0.036783769038938985,
+    0.8407317932092251,
+    0.5396535034375601
+   ],
+   "sha256": "61e9d29aecdfccbcc1517cd76d5f2ff78e51aa6ccc9d16be4c13e3ab7c0e969c",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0500302222647635,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "ea7b64dadddef1d7a5fa8d421ad6b5dbd856f8a836864b8bc6831dfcc1b25c7e"
+  },
+  {
+   "id": "001_f003492",
+   "file": "001_f003492.jpg",
+   "video": "001",
+   "sourceFrame": 3492,
+   "position": [
+    -28.883385938947505,
+    7.446475732100117,
+    -19.21799490510241
+   ],
+   "e57Quaternion": [
+    0.02458286766903041,
+    -0.03677332075707626,
+    0.8718694480132652,
+    0.48773668215411947
+   ],
+   "sha256": "92e660e42a2910d4fd30f8ef54123553990f4db9c06017092febb1ab37828214",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0429179546953318,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "0df8a09e93801b2032a9a0023a44c0ebb20fb6172c8f5f388292089bc39fbae2"
+  },
+  {
+   "id": "001_f003504",
+   "file": "001_f003504.jpg",
+   "video": "001",
+   "sourceFrame": 3504,
+   "position": [
+    -28.633329772699998,
+    7.4643711980727225,
+    -19.323525662472903
+   ],
+   "e57Quaternion": [
+    0.015123251453354528,
+    -0.023984959409600864,
+    0.8707287496131754,
+    0.4909454690540231
+   ],
+   "sha256": "a9f59dbc0740c49295bc83c21c93207f340a5fa83f4aa289e0196f48b84132ee",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0608134206679374,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "86aaa4bd78232f78ba073205d758a19ad1667a26fecdbee53767152ff2e177a3"
+  },
+  {
+   "id": "001_f003516",
+   "file": "001_f003516.jpg",
+   "video": "001",
+   "sourceFrame": 3516,
+   "position": [
+    -28.349141314435602,
+    7.450308018640206,
+    -19.364053618246256
+   ],
+   "e57Quaternion": [
+    -0.0001563463033047937,
+    -0.03218407620062032,
+    0.8755943329175216,
+    0.4819737803632751
+   ],
+   "sha256": "5e8e7275c9dbd69b303745ffa7131db3836bf99ff98f9d31dd81b7222ae93de3",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0467502412354213,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "7c6cd8ac15c8c8f431fc38a4a48786369f338c5b23c2454d8892518795f2a06b"
+  },
+  {
+   "id": "001_f003528",
+   "file": "001_f003528.jpg",
+   "video": "001",
+   "sourceFrame": 3528,
+   "position": [
+    -28.076715178776112,
+    7.457751738010324,
+    -19.418063865393222
+   ],
+   "e57Quaternion": [
+    0.0071759304774017055,
+    -0.002385415790950827,
+    0.8932192259416473,
+    0.4495578163278806
+   ],
+   "sha256": "8c3bb065b7dd9b3750e4235b48ea4109f4688986e5dc153ba62846cf33b1a215",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.054193960605539,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "23193c344ebcfbac3cb0dd1eb12fd60e51e478a9cfef612161e52ecb3b822e57"
+  },
+  {
+   "id": "001_f003540",
+   "file": "001_f003540.jpg",
+   "video": "001",
+   "sourceFrame": 3540,
+   "position": [
+    -27.833813724720343,
+    7.456353905136195,
+    -19.509061137141714
+   ],
+   "e57Quaternion": [
+    -0.029871624420778474,
+    -0.012526521287423922,
+    0.8944648587315811,
+    0.4459634388749737
+   ],
+   "sha256": "0fb5b5692b316776c42cb97b6a8487e382f126cf1b6c0d6613c9d4f50bd1961d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.05279612773141,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "052decb9e9e8ce883e720ae0f4e7e1d9d480c4e52b0e0c613605a4a9a19b507d"
+  },
+  {
+   "id": "001_f003552",
+   "file": "001_f003552.jpg",
+   "video": "001",
+   "sourceFrame": 3552,
+   "position": [
+    -27.566642841786418,
+    7.46416600442047,
+    -19.574243625619946
+   ],
+   "e57Quaternion": [
+    -0.03609941782183712,
+    -0.02863459092917523,
+    0.8981436798319615,
+    0.43728117111664694
+   ],
+   "sha256": "28913d954f04c293293104fb302cf27c529d727d0bd43fbeec63aa0bdd719b45",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0606082270156847,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "1651fb187eaf20e813ed1886f72ebac92d2c9e0e6a525a82b30a734ad82717ad"
+  },
+  {
+   "id": "001_f003564",
+   "file": "001_f003564.jpg",
+   "video": "001",
+   "sourceFrame": 3564,
+   "position": [
+    -27.26762418691783,
+    7.466133376578117,
+    -19.637580883382185
+   ],
+   "e57Quaternion": [
+    -0.05715045386100183,
+    -0.03216204470695752,
+    0.9016816650973737,
+    0.42739864685206547
+   ],
+   "sha256": "5331f49cdca59bf210b17a22b1fabfc928915e1169cee08ecd215dae4f7ac15d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.062575599173332,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "c90b633d1367c60834f8bb5607578cbf840b54efb3aa4c5e8ec4a38f71baf327"
+  },
+  {
+   "id": "001_f003576",
+   "file": "001_f003576.jpg",
+   "video": "001",
+   "sourceFrame": 3576,
+   "position": [
+    -26.936393955396575,
+    7.457064325424977,
+    -19.71902416747868
+   ],
+   "e57Quaternion": [
+    -0.007915627470252831,
+    -0.0007373304570779819,
+    0.9066664795755625,
+    0.4217732732163166
+   ],
+   "sha256": "a3d0d980a82a48337147192e782b19d3c2e5282fde9ada6865f0e09694a5f610",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0535065480201915,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "dbbe186bfb840e6fd03f4e0535997c00d5225d2dd295d374fdb8389e590929c5"
+  },
+  {
+   "id": "001_f003588",
+   "file": "001_f003588.jpg",
+   "video": "001",
+   "sourceFrame": 3588,
+   "position": [
+    -26.637850455903266,
+    7.481472873006252,
+    -19.82234812474907
+   ],
+   "e57Quaternion": [
+    -0.011329911989583427,
+    -0.0026582346464338116,
+    0.8848200640591044,
+    0.4657875278722213
+   ],
+   "sha256": "6064aa3b6b9345013570f40bc841fe013479d15cbe97a150cb12bb824eec414f",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.077915095601467,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "17b18d8e83d5e2d59a4bf6c37fb76300d9e3720f192046975eeb3d17da05416f"
+  },
+  {
+   "id": "001_f003600",
+   "file": "001_f003600.jpg",
+   "video": "001",
+   "sourceFrame": 3600,
+   "position": [
+    -26.345235489301402,
+    7.465566612965574,
+    -19.866327956578246
+   ],
+   "e57Quaternion": [
+    -0.009987103907964671,
+    9.270437149003074e-05,
+    0.8751574408587975,
+    0.48373515777841836
+   ],
+   "sha256": "d24f0388a5b7289f21cc1b1ecd3f635d4e0a84ba81157ad2be556e68ae75a924",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.062008835560789,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "bae6366cbf1f3a983c882744f08266acd279a1106e8469db81f1b9c139a2ed3c"
+  },
+  {
+   "id": "001_f003612",
+   "file": "001_f003612.jpg",
+   "video": "001",
+   "sourceFrame": 3612,
+   "position": [
+    -26.062634258065753,
+    7.477018398399656,
+    -19.880248938084584
+   ],
+   "e57Quaternion": [
+    -0.025094867469835386,
+    -0.033876510896667,
+    0.8820027681757825,
+    0.4693546064186399
+   ],
+   "sha256": "6027ce4a3760f0d0af1dcd02dea14e112eae25fe455a3a982b22b4a908f1a5e7",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0734606209948705,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "489d04fcb706fe484a37797d6155694d47f62f09966d9c4fdcbb5ffefc8f8cc1"
+  },
+  {
+   "id": "001_f003624",
+   "file": "001_f003624.jpg",
+   "video": "001",
+   "sourceFrame": 3624,
+   "position": [
+    -25.76272490887024,
+    7.45693712310914,
+    -19.963083633596625
+   ],
+   "e57Quaternion": [
+    -0.025803708083089846,
+    -0.013353675334773133,
+    0.8878974347288613,
+    0.4591230699998899
+   ],
+   "sha256": "3d892d3161e9b513677355e12db2e3041b035c44cade3cd4d168fdf4d62dd974",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0533793457043545,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "7732374c717cb5a286ef46ad4a18d2c35a649c424bcd36824870566a332c7f23"
+  },
+  {
+   "id": "001_f003636",
+   "file": "001_f003636.jpg",
+   "video": "001",
+   "sourceFrame": 3636,
+   "position": [
+    -25.4714645447788,
+    7.484337655988568,
+    -20.02409746726667
+   ],
+   "e57Quaternion": [
+    -0.055034546706376405,
+    -0.009501023121171839,
+    0.8641624487057081,
+    0.500104180621827
+   ],
+   "sha256": "ee010e1f410a8cb16ab40452f3c25ebc58161149a1ea4b1b1ce6190bfd7146b9",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.080779878583783,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "8838b59bb20ca7ada1c86a5f71c856fb259c2e2ab0352b8ebfce991764767562"
+  },
+  {
+   "id": "001_f003648",
+   "file": "001_f003648.jpg",
+   "video": "001",
+   "sourceFrame": 3648,
+   "position": [
+    -25.13105296247734,
+    7.467003631778455,
+    -20.015434700537046
+   ],
+   "e57Quaternion": [
+    -0.011082853099657005,
+    -0.02668460379564935,
+    0.85013494704912,
+    0.5257715036907485
+   ],
+   "sha256": "6eb2747e8b1cd915e852b995cc6f5c7f424f292deb1166e4cf77dea2ed6dbb40",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0634458543736702,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "fd6426d5b918d2e017a6a9c23590fd3f93b707279ef0a7e15a2812fc3f95540f"
+  },
+  {
+   "id": "001_f003660",
+   "file": "001_f003660.jpg",
+   "video": "001",
+   "sourceFrame": 3660,
+   "position": [
+    -24.83604053896005,
+    7.4846466416294355,
+    -20.04578553355489
+   ],
+   "e57Quaternion": [
+    0.006712931238371747,
+    -0.013789996872647982,
+    0.8597665943045921,
+    0.5104568305531078
+   ],
+   "sha256": "eea3cd101df00fb5b75c88ab5ba2662c8536edb43d64e8d877dd1df6c58d2525",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0810888642246503,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "790620b52663f02536fea9374bf12cd4d66d1199105cb78d9b3dcd895d44461b"
+  },
+  {
+   "id": "001_f003672",
+   "file": "001_f003672.jpg",
+   "video": "001",
+   "sourceFrame": 3672,
+   "position": [
+    -24.571589227438114,
+    7.4854796721669015,
+    -20.112791818281767
+   ],
+   "e57Quaternion": [
+    -0.03796911639960789,
+    -0.043326388518770395,
+    0.8599723884977497,
+    0.5070785553336181
+   ],
+   "sha256": "9344f8c51b1fef1c6dcdaedea87e71676b1e1b1bfcf7f80c08d028ba9267294a",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0819218947621163,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "f86874c7a912bcb68b65a18b29b5a79f14bd79d4e7936a440ef201366d651bee"
+  },
+  {
+   "id": "001_f003684",
+   "file": "001_f003684.jpg",
+   "video": "001",
+   "sourceFrame": 3684,
+   "position": [
+    -24.276134891135943,
+    7.488373227041739,
+    -20.158849220687827
+   ],
+   "e57Quaternion": [
+    -0.04402727318543953,
+    -0.014045669018445171,
+    0.843226810546656,
+    0.535567796243382
+   ],
+   "sha256": "7cc1867a3d1e6a2c3ec29fddb8215c75ff463ec10d09d7386a868762fcbfddf6",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.084815449636954,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "91f559b16e3eb664feba8d8ca2acfd250b4d781077152a220ad3529deecb01b5"
+  },
+  {
+   "id": "001_f003696",
+   "file": "001_f003696.jpg",
+   "video": "001",
+   "sourceFrame": 3696,
+   "position": [
+    -23.969944477860285,
+    7.475350867404696,
+    -20.142165711103097
+   ],
+   "e57Quaternion": [
+    -0.05516892782985418,
+    -0.009498906504390022,
+    0.8346924729702278,
+    0.5478637017946808
+   ],
+   "sha256": "a3c4e74ee268e9a1cec521a32215d52009069a46d3840baf6f08b6af3afc4688",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.071793089999911,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "d9b74919117dc421c910f1f2bcf716ed53040ffb653408ce1c56c26a5ccca14c"
+  },
+  {
+   "id": "001_f003708",
+   "file": "001_f003708.jpg",
+   "video": "001",
+   "sourceFrame": 3708,
+   "position": [
+    -23.692686981611796,
+    7.472665904150303,
+    -20.172645196865446
+   ],
+   "e57Quaternion": [
+    -0.06010209030427502,
+    0.0040062435255248845,
+    0.853850790169974,
+    0.517020808942911
+   ],
+   "sha256": "404cf261cadee7ad2850118006f270619cedf4d5c74d0d0a5a44ab2b4dff6baa",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.069108126745518,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "7926c4631d83b664bfe4fe1ccc88433adbace0ca48a510c345af3243563e3436"
+  },
+  {
+   "id": "001_f003720",
+   "file": "001_f003720.jpg",
+   "video": "001",
+   "sourceFrame": 3720,
+   "position": [
+    -23.401510410197606,
+    7.48563206432803,
+    -20.21045756429252
+   ],
+   "e57Quaternion": [
+    -0.07414280684637728,
+    0.0008062718545910689,
+    0.833745126824261,
+    0.5471482958169879
+   ],
+   "sha256": "34b1a51a6bcb9a1e673a660662bb5b4f14b6ab228eae249e2b8cae67f0adde90",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0820742869232447,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "1a08717199a63a763df19b2cfb51780f884571999fcb26747e78feb404c8aa15"
+  },
+  {
+   "id": "001_f003732",
+   "file": "001_f003732.jpg",
+   "video": "001",
+   "sourceFrame": 3732,
+   "position": [
+    -23.098860337541673,
+    7.4732193806301765,
+    -20.180178217630647
+   ],
+   "e57Quaternion": [
+    -0.027255988003213785,
+    0.006614739376333201,
+    0.8222075924055747,
+    0.5684962896374789
+   ],
+   "sha256": "ed7033e2e27b84c17282ac084bddf4db56a47dd8f12d43e05f5fa37d7bbea5d8",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0696616032253914,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "3fd5800715034e2066a9fc8608a89eccf8755b2ec581a543762ab97e9cd024b2"
+  },
+  {
+   "id": "001_f003744",
+   "file": "001_f003744.jpg",
+   "video": "001",
+   "sourceFrame": 3744,
+   "position": [
+    -22.780877950281912,
+    7.4906680706286055,
+    -20.116915776203946
+   ],
+   "e57Quaternion": [
+    0.03727664456543917,
+    -0.003013881806741313,
+    0.8330227056103792,
+    0.551973314775235
+   ],
+   "sha256": "dcb4313d83517c8bc9aa98889d4df6eab0639f668b15875dcb9f85c4d5569094",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0871102932238204,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "a5ebdb005bc882030ce99598e800ed0d749aae4f1242284a6917ea9d03e2ea39"
+  },
+  {
+   "id": "001_f003756",
+   "file": "001_f003756.jpg",
+   "video": "001",
+   "sourceFrame": 3756,
+   "position": [
+    -22.50319268509438,
+    7.475510793452875,
+    -20.154138338930288
+   ],
+   "e57Quaternion": [
+    0.013157419851418243,
+    0.003919818572701696,
+    0.8379211586076629,
+    0.5456185932341406
+   ],
+   "sha256": "007b54f02c753cb015f630f3d7f818a62bcf240080a4234c66f507d2775375dd",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0719530160480897,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "dea12025b2ee78a89a8da837aa52756cc7d918a5e56e1d5006ca68831dd56558"
+  },
+  {
+   "id": "001_f003768",
+   "file": "001_f003768.jpg",
+   "video": "001",
+   "sourceFrame": 3768,
+   "position": [
+    -22.219748589242325,
+    7.501134713241793,
+    -20.183817207447905
+   ],
+   "e57Quaternion": [
+    -0.018809212975671858,
+    0.007436733228984127,
+    0.8220409788151275,
+    0.5690690095715843
+   ],
+   "sha256": "6d041b5f6982f6e5cdae7ca9c2e4cbb01699a0a6e17c8cc89c616fe1f3185a81",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.097576935837008,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "3ba5ec7df54d86309220811e0ec77d2088bbbda966c2ef8ed6f00bb07ef5c3fe"
+  },
+  {
+   "id": "001_f003780",
+   "file": "001_f003780.jpg",
+   "video": "001",
+   "sourceFrame": 3780,
+   "position": [
+    -21.922416364524793,
+    7.4812992154700435,
+    -20.151304076547195
+   ],
+   "e57Quaternion": [
+    -0.022738165666734027,
+    -0.003081825142932514,
+    0.8100860433153629,
+    0.5858618272268306
+   ],
+   "sha256": "d0303a53d0b43f8d599fdad68b89f0a84feded95f61462fd068c3b3379c326fa",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0777414380652584,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "843b4f52eb2d4b8c5f12bf6345cc378fb0b4f765d1ea6d5a624d019a1d9e4c79"
+  },
+  {
+   "id": "001_f003792",
+   "file": "001_f003792.jpg",
+   "video": "001",
+   "sourceFrame": 3792,
+   "position": [
+    -21.63922186429223,
+    7.496649814103903,
+    -20.13211176135177
+   ],
+   "e57Quaternion": [
+    -0.01669716742512618,
+    0.005017460978384135,
+    0.8179452756171213,
+    0.5750317867569924
+   ],
+   "sha256": "0bb0db270aee96a93f5402e59c89b53d1424dd1f06752a95e96d5ac70ba47df4",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.093092036699118,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "a054e20d5f5e9b4b9c089010e679c56bc3cec4dbce2ce420124ac9d94f192e6d"
+  },
+  {
+   "id": "001_f003804",
+   "file": "001_f003804.jpg",
+   "video": "001",
+   "sourceFrame": 3804,
+   "position": [
+    -21.31283244403115,
+    7.501145539653173,
+    -20.15442630599169
+   ],
+   "e57Quaternion": [
+    -0.027785912235304834,
+    0.025261115289121106,
+    0.8226809434161517,
+    0.5672617424747701
+   ],
+   "sha256": "b147f8dae9ee60c7c01e7bc34bb41de059bcddf25fdd0e5c0824a6b276f46640",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.097587762248388,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "af1493cdda4da55c6d88b92288fa954909bc19866b470a25fec258132363bbcd"
+  },
+  {
+   "id": "001_f003816",
+   "file": "001_f003816.jpg",
+   "video": "001",
+   "sourceFrame": 3816,
+   "position": [
+    -21.033184966932858,
+    7.50500589428224,
+    -20.1327913410078
+   ],
+   "e57Quaternion": [
+    -0.018142378253735093,
+    0.011855077093873843,
+    0.8095907073840913,
+    0.5865945770084507
+   ],
+   "sha256": "6e4f30a23ab96b5846bf2ceb42a27d06c1562dc53461ddef721c55d0c72e8d40",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.101448116877455,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "f7aaf08bc594dbc0ab51651e3a107aee9a52b4bd2ae0b05d7a54eff9a6876f3b"
+  },
+  {
+   "id": "001_f003828",
+   "file": "001_f003828.jpg",
+   "video": "001",
+   "sourceFrame": 3828,
+   "position": [
+    -20.724702662568657,
+    7.51038212497839,
+    -20.065946424556838
+   ],
+   "e57Quaternion": [
+    0.0022213292780295683,
+    -0.011701015936334236,
+    0.7914761093239071,
+    0.6110840533771005
+   ],
+   "sha256": "1de73683af3b746f0eb41c6ee9c9d62babd9c504ab20ca2f7682e9a8c243e992",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.106824347573605,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "fcf669b37a668e3f6d20bd3318cd5550c75a1b4be532d35800b8814a400e55af"
+  },
+  {
+   "id": "001_f003840",
+   "file": "001_f003840.jpg",
+   "video": "001",
+   "sourceFrame": 3840,
+   "position": [
+    -20.428817170937492,
+    7.503170189659305,
+    -20.044792831947312
+   ],
+   "e57Quaternion": [
+    -0.0043848572790515135,
+    0.0033441310580519397,
+    0.7966150174102367,
+    0.6044618299368434
+   ],
+   "sha256": "5c71dbf591d85c21796b910843f9c0a75c8f5564d19c039f9c62d9e78057ee81",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.09961241225452,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "c2ff4c457aa47d25a99cdbb092dc1c925f85bf88fa55061cd69555c90d7e3f59"
+  },
+  {
+   "id": "001_f003852",
+   "file": "001_f003852.jpg",
+   "video": "001",
+   "sourceFrame": 3852,
+   "position": [
+    -20.149008578978442,
+    7.524362291035063,
+    -20.00901978479164
+   ],
+   "e57Quaternion": [
+    -0.04809735849931025,
+    -0.015472748239368691,
+    0.7868043749465893,
+    0.6151309728279148
+   ],
+   "sha256": "3fb7d0ee5c443154eb3d2705a9c8db5c9ac9bbb7158b0b969798b83b43efca3d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.1208045136302776,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "588cf302d966739cd7294866dec0138c1aeee7d528162c1f8f6f80ae2b7297c3"
+  },
+  {
+   "id": "001_f003864",
+   "file": "001_f003864.jpg",
+   "video": "001",
+   "sourceFrame": 3864,
+   "position": [
+    -19.866320941484368,
+    7.509035570983323,
+    -19.913191685007153
+   ],
+   "e57Quaternion": [
+    -0.030272449749837813,
+    -0.017786749100834803,
+    0.7727543631201229,
+    0.6337333071737516
+   ],
+   "sha256": "9f3e7d8458cde5d11dc7c47032a674d50def37c284ee5523fab073ad139ce986",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.1054777935785376,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "97a6e1910eaf13720a3857eced7ae839c3281b7f6be6c9cc33e42bbb1014edee"
+  },
+  {
+   "id": "001_f003876",
+   "file": "001_f003876.jpg",
+   "video": "001",
+   "sourceFrame": 3876,
+   "position": [
+    -19.614428760548765,
+    7.52655267843381,
+    -19.815507354666355
+   ],
+   "e57Quaternion": [
+    -0.04522521889642696,
+    -0.02352510820267696,
+    0.7902930820178301,
+    0.6106046948514087
+   ],
+   "sha256": "03b90c55beffe892ec6d362c389f44915055235badb88e9853d7b6319adc1a75",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.122994901029025,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "22b60d962bc635aae8a4fc503c6ea52a60e06e3950ca22b9a3bd454e175c3113"
+  },
+  {
+   "id": "001_f003888",
+   "file": "001_f003888.jpg",
+   "video": "001",
+   "sourceFrame": 3888,
+   "position": [
+    -19.346614159741804,
+    7.5128285334556235,
+    -19.745666246615222
+   ],
+   "e57Quaternion": [
+    -0.013729583941213958,
+    -0.01483883091296075,
+    0.7947974191541032,
+    0.606538020348201
+   ],
+   "sha256": "838ccf4a8704b629e2c38f56eb5f398ade6ada4383436767a6a7f3c533467b36",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.1092707560508384,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "908e4d23cc4d0fdf04ad4293d711ad8a08ca179c5be09954dadee5844593291a"
+  },
+  {
+   "id": "001_f003900",
+   "file": "001_f003900.jpg",
+   "video": "001",
+   "sourceFrame": 3900,
+   "position": [
+    -19.055271895731558,
+    7.527899648468907,
+    -19.706531725967967
+   ],
+   "e57Quaternion": [
+    -0.002815489034687154,
+    -0.008527939076550028,
+    0.789991595774244,
+    0.6130518949344056
+   ],
+   "sha256": "e4724bd729381e58b504b6d5878cdabd849756a5147665344f40aff3bc3001d5",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.1243418710641215,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "93ab3129c14e50aa89edde3f2406b173772742ee03159197ab9c313c9f2f05c8"
+  },
+  {
+   "id": "001_f003912",
+   "file": "001_f003912.jpg",
+   "video": "001",
+   "sourceFrame": 3912,
+   "position": [
+    -18.74641422374262,
+    7.510792296104036,
+    -19.6587108131801
+   ],
+   "e57Quaternion": [
+    0.020749250758641653,
+    0.019491961793288465,
+    0.7865571978373946,
+    0.6168608486106001
+   ],
+   "sha256": "bc945cd9aeacb873da85b56eff3a5f2dafc602652d72c0997e2d8a9a7cf5ab81",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.1072345186992507,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "f3663fa2146c3f9f7e988d2491c44ae22486eb209286bef761a0e30bb18ec90c"
+  },
+  {
+   "id": "001_f003924",
+   "file": "001_f003924.jpg",
+   "video": "001",
+   "sourceFrame": 3924,
+   "position": [
+    -18.49543620709532,
+    7.535526860630678,
+    -19.59063625636012
+   ],
+   "e57Quaternion": [
+    0.010732192420780953,
+    0.01744271815477879,
+    0.78486500956251,
+    0.6193282557688269
+   ],
+   "sha256": "9c1709b9ec3e865de1f4ffb7a27827f03fdee54c138359fcc91a7604c68167ce",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.1319690832258926,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "eef9d3a627d2b7aa828c5db2d2766ce3acc033783c4fb0ba7019a59ce3cd6162"
+  },
+  {
+   "id": "001_f003936",
+   "file": "001_f003936.jpg",
+   "video": "001",
+   "sourceFrame": 3936,
+   "position": [
+    -18.22158633762869,
+    7.526151811263498,
+    -19.54971214139148
+   ],
+   "e57Quaternion": [
+    -0.0028674282196476633,
+    0.0025738008679630662,
+    0.7703760412408591,
+    0.637578158727665
+   ],
+   "sha256": "cf644809b9b3401926d32705bfc0881808b75a4d5968c6022b85142bccdfd374",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.1225940338587126,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "5107ac07b7579ed94436202b507494e4ba8d89eee50ee2221a32f5d646ffce4c"
+  },
+  {
+   "id": "001_f003948",
+   "file": "001_f003948.jpg",
+   "video": "001",
+   "sourceFrame": 3948,
+   "position": [
+    -17.93952530159919,
+    7.535245038672419,
+    -19.502617355268956
+   ],
+   "e57Quaternion": [
+    0.001957430788094166,
+    0.026508324273050506,
+    0.7479036610326176,
+    0.6632748985322392
+   ],
+   "sha256": "147d892ec29b5075916325eb871f9a07191aadd033800690094dd70a7970c943",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.1316872612676336,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "9ecf4035b4abcf95a54343d943e2a1b6a82ded523425047df41d28da979487c9"
+  },
+  {
+   "id": "001_f003960",
+   "file": "001_f003960.jpg",
+   "video": "001",
+   "sourceFrame": 3960,
+   "position": [
+    -17.67949604055627,
+    7.528837280426986,
+    -19.394844211960645
+   ],
+   "e57Quaternion": [
+    -0.018861982479352134,
+    0.012721321135116197,
+    0.7462823805208076,
+    0.6652405595945894
+   ],
+   "sha256": "5823ea38ce5b5990c49c7cc06b2f8af7e954fff9558c95a62409203f46b0905c",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.1252795030222007,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "947b521dc4c6d5c8bb64540f0acb3225c2f5ae343d455c1149b8b29141af3bb2"
+  },
+  {
+   "id": "001_f003972",
+   "file": "001_f003972.jpg",
+   "video": "001",
+   "sourceFrame": 3972,
+   "position": [
+    -17.422030153950956,
+    7.53281635229132,
+    -19.315067141661068
+   ],
+   "e57Quaternion": [
+    -0.00578428966888254,
+    0.0019568022555861717,
+    0.7795023254232453,
+    0.6263695694857089
+   ],
+   "sha256": "23b2ef592440ebe04ab5c162867e08e26d6849e5a07e9a1e8f98c81184215a78",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.129258574886535,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "5519a9654d552a6df518ca4b41eb5087cb24a3b6d3cb5daf9a1982346ed9be56"
+  },
+  {
+   "id": "001_f003984",
+   "file": "001_f003984.jpg",
+   "video": "001",
+   "sourceFrame": 3984,
+   "position": [
+    -17.13897293568242,
+    7.544953661734249,
+    -19.263389070154666
+   ],
+   "e57Quaternion": [
+    -0.021738061192013283,
+    -0.00923643311874239,
+    0.7403863964412212,
+    0.6717664244092869
+   ],
+   "sha256": "9481871441224050424fc9afd66e4aa55af9e7bb575aac41830d41c2371d1493",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.141395884329464,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "6fbe6c0528adacedf7c0d65c61dc760d0bab15d31c4fdede50dba985e2880a7d"
+  },
+  {
+   "id": "001_f003996",
+   "file": "001_f003996.jpg",
+   "video": "001",
+   "sourceFrame": 3996,
+   "position": [
+    -16.866541461672917,
+    7.524168034391485,
+    -19.15132336643143
+   ],
+   "e57Quaternion": [
+    -0.013984882127903409,
+    -0.012552799973520622,
+    0.7139733003111011,
+    0.699920693169996
+   ],
+   "sha256": "b7b8e9c3812d9ebfcf33d0c53afd8887566d2dc96028b10709e2b292213a5cef",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.1206102569866996,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "bbf4376d06b92fe3c28a515e71ae2c2cd082b0d5002e97fd5d27b87d3b45085d"
+  },
+  {
+   "id": "001_f004008",
+   "file": "001_f004008.jpg",
+   "video": "001",
+   "sourceFrame": 4008,
+   "position": [
+    -16.61132483042012,
+    7.539395731169214,
+    -19.026127487369422
+   ],
+   "e57Quaternion": [
+    -0.011206233394918604,
+    -0.025559884418910425,
+    0.7240924839165575,
+    0.6891380031438845
+   ],
+   "sha256": "b9a8bb751a4c0cb5c135d9e4a9acd7692661afe69c94fe63699801390c7ecfa4",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.1358379537644288,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "01dc4b983aec752a280b498308085f057406f426e6e5c220f60fa0bb2c2a5bdd"
+  },
+  {
+   "id": "001_f004020",
+   "file": "001_f004020.jpg",
+   "video": "001",
+   "sourceFrame": 4020,
+   "position": [
+    -16.382465592752773,
+    7.535751966954853,
+    -18.960100622166784
+   ],
+   "e57Quaternion": [
+    -0.013557934249023119,
+    -0.028713993680964237,
+    0.7119323017479784,
+    0.701529818834249
+   ],
+   "sha256": "f36211a3a14d27074faf93754072a9098d9052b7b209fbad6b6d8188b75fb066",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.1321941895500682,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "ce406ca914bdd101a2aff011054b46762f20898f3ca7c20c4eabe9da9ca46bef"
+  },
+  {
+   "id": "001_f004032",
+   "file": "001_f004032.jpg",
+   "video": "001",
+   "sourceFrame": 4032,
+   "position": [
+    -16.204165136022066,
+    7.5540277202132105,
+    -18.90237829242473
+   ],
+   "e57Quaternion": [
+    -0.03293303112958496,
+    -0.032808445732227055,
+    0.6635679492402546,
+    0.7466703409740714
+   ],
+   "sha256": "f242b52094bfd24218e18f4df941ca03f85294aeafcb3f13389dac69194e0844",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.3051244456770776,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "d9f4fc455a53545096fde7e3fe0404fc575071d17ad3f9407bbb0461366e673b"
+  },
+  {
+   "id": "001_f004044",
+   "file": "001_f004044.jpg",
+   "video": "001",
+   "sourceFrame": 4044,
+   "position": [
+    -16.079567304245124,
+    7.445161396397875,
+    -18.817712623136224
+   ],
+   "e57Quaternion": [
+    -0.052004500027025904,
+    -0.029888462765060866,
+    0.6144960520801767,
+    0.7866363923366104
+   ],
+   "sha256": "b919fef109fbd60ba4ecdd01a038d5460c1f39f022c565aca5dc919a0a46a26f",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.1962581218617423,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "408a4f11eddff7fdce96fdad27688f382491b7c595f279d6b1338420632e9546"
+  },
+  {
+   "id": "001_f004056",
+   "file": "001_f004056.jpg",
+   "video": "001",
+   "sourceFrame": 4056,
+   "position": [
+    -15.919200841476457,
+    7.390374512176072,
+    -18.643456345767568
+   ],
+   "e57Quaternion": [
+    -0.010702473095153474,
+    0.01840313545389468,
+    0.4555681873892233,
+    0.8899462951852829
+   ],
+   "sha256": "19f200a3584eb0a783ab890ae8e0337a6d9f0c42af0230a9687d26e561be45d1",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.141471237639939,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "0f11bd5cdfc31b1f74b66bbcb29906e84882ab596225d181402d7c95d1cfb293"
+  },
+  {
+   "id": "001_f004068",
+   "file": "001_f004068.jpg",
+   "video": "001",
+   "sourceFrame": 4068,
+   "position": [
+    -15.835854077547843,
+    7.383925631613761,
+    -18.450002553520687
+   ],
+   "e57Quaternion": [
+    0.011985318006570858,
+    2.419365042013392e-05,
+    0.3832640932816569,
+    0.9235610355401197
+   ],
+   "sha256": "fe57b39ccbf90e4450f5ab47fc2b55734c73ce1a3b7840cf11d6d6e601df503e",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.135022357077628,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "46d87926905ea245cd960908ad7de19bf06747139292c0349529bc5c5b9f1fa9"
+  },
+  {
+   "id": "001_f004080",
+   "file": "001_f004080.jpg",
+   "video": "001",
+   "sourceFrame": 4080,
+   "position": [
+    -15.768203465006316,
+    7.391432662109173,
+    -18.245804146510867
+   ],
+   "e57Quaternion": [
+    -0.011472774640702767,
+    -0.0013753658429678664,
+    0.31859855512066915,
+    0.947819310040613
+   ],
+   "sha256": "7786aaeb117ea983fe49015739209b985629867a885ac2e7ef160074d9adeb30",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.14252938757304,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "1a77d4e40811913764dae316dd712f4a22783ad1a5ffde8a0e608053845c6fb5"
+  },
+  {
+   "id": "001_f004092",
+   "file": "001_f004092.jpg",
+   "video": "001",
+   "sourceFrame": 4092,
+   "position": [
+    -15.77029976897364,
+    7.354390451248954,
+    -17.952881820599465
+   ],
+   "e57Quaternion": [
+    0.018057677926587228,
+    -0.02709762861132022,
+    0.27963686646939534,
+    0.9595534699550204
+   ],
+   "sha256": "1531c1e80f984e20f715dedc68c5bc7608a2b51e35c8f0153e8d3d22202a0322",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.1054871767128214,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "587255f60dfac3f778c929d6699caacdca77c6e7acb18c99d5e4eb7798fea0e7"
+  },
+  {
+   "id": "001_f004104",
+   "file": "001_f004104.jpg",
+   "video": "001",
+   "sourceFrame": 4104,
+   "position": [
+    -15.713481660178246,
+    7.360410490299488,
+    -17.660287789513553
+   ],
+   "e57Quaternion": [
+    0.04708874409816464,
+    0.029925282175756962,
+    0.26749376284437854,
+    0.9619429372396859
+   ],
+   "sha256": "f3aebd4c24ef4127a32601da90eac426e51bd3dfdd5cd4b5a2f94057b3f9ece3",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.111507215763355,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "3491f032df397614197c193761ad53367767fe0fda84ec77574482cc587a1f58"
+  },
+  {
+   "id": "001_f004116",
+   "file": "001_f004116.jpg",
+   "video": "001",
+   "sourceFrame": 4116,
+   "position": [
+    -15.692572431828706,
+    7.346171565881898,
+    -17.4004766959588
+   ],
+   "e57Quaternion": [
+    0.001338034987142886,
+    0.0022775930777807793,
+    0.2106979427944823,
+    0.9775476454548486
+   ],
+   "sha256": "226ccfdf3077ff97fa9c47b4bf529654901a2688880277c81a12dad82e1d98a5",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.097268291345765,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "cf8b83a00654b09b7c2a6c9cede215c43620f036a808573c267eb29d2000f89f"
+  },
+  {
+   "id": "001_f004128",
+   "file": "001_f004128.jpg",
+   "video": "001",
+   "sourceFrame": 4128,
+   "position": [
+    -15.703747087013564,
+    7.3494275523574615,
+    -17.10244436772001
+   ],
+   "e57Quaternion": [
+    0.014503416481862198,
+    0.008749470350174414,
+    0.1778076986660766,
+    0.9839194682361047
+   ],
+   "sha256": "869f23b26c2cb9bb43b3f4b99f1208961d0d1033962d678693e09eb7b4571598",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.1005242778213287,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "3a0357d73a0ba1e3038120da58731710a55132c5fbc7be76b8eb505660c9fd00"
+  },
+  {
+   "id": "001_f004140",
+   "file": "001_f004140.jpg",
+   "video": "001",
+   "sourceFrame": 4140,
+   "position": [
+    -15.717701922929425,
+    7.341708008324289,
+    -16.820649010130037
+   ],
+   "e57Quaternion": [
+    -0.05656483872559669,
+    0.03746047357834751,
+    0.10525484861634085,
+    0.9921282925015215
+   ],
+   "sha256": "6a50fe8b018b2d1899c23fc4d0645bbdf06c04c2505dba9cdd33f41efc01b400",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.0928047337881566,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "f171d80e804466c7aaa0a31f9f324845c3eee5d9481fc544d670ef4295c2bcfa"
+  },
+  {
+   "id": "001_f004152",
+   "file": "001_f004152.jpg",
+   "video": "001",
+   "sourceFrame": 4152,
+   "position": [
+    -15.704205114057949,
+    7.326963350176831,
+    -16.47384930258088
+   ],
+   "e57Quaternion": [
+    -0.037853938754778646,
+    0.0013132546405460422,
+    0.12162077761491161,
+    0.9918536893793071
+   ],
+   "sha256": "74a2a1d407bf7b1e90b229c4b447470308e95f104534c7c6ae8e8ba7b5ae4b95",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.078060075640698,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "dda2d3e57dfe6fd8d98bc75e6342738c3b03530f1c6994dcef5b4ebe43f7aaad"
+  },
+  {
+   "id": "001_f004164",
+   "file": "001_f004164.jpg",
+   "video": "001",
+   "sourceFrame": 4164,
+   "position": [
+    -15.689711318618293,
+    7.335613726390139,
+    -16.185894854645177
+   ],
+   "e57Quaternion": [
+    -0.03136326583569814,
+    -0.018115691297318944,
+    0.13584042570431726,
+    0.9900684552238848
+   ],
+   "sha256": "0e1746b1765133f97ff5fcfe518747c670d09f2af53a2dd9318f2bb7217bbcb7",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 2.086710451854006,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "f381daf0400e7a5c0ee1110bd956bc97d968a3c5536f4e6656fe8701d3046a62"
+  },
+  {
+   "id": "001_f004176",
+   "file": "001_f004176.jpg",
+   "video": "001",
+   "sourceFrame": 4176,
+   "position": [
+    -15.725585301718386,
+    7.217046819461244,
+    -15.969606612776381
+   ],
+   "e57Quaternion": [
+    -0.05277207632920829,
+    -0.020136361319606152,
+    0.11709545026282704,
+    0.991513131753915
+   ],
+   "sha256": "62dba32da080d7447d93db1a78e17200cb1f5202927e1a52aaecdf8830ba1068",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.9688902719148569,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "29cb6d696e1a2bbcc44d28cce1065d74c0b0ae8be736507353131112277ec0d2"
+  },
+  {
+   "id": "001_f004188",
+   "file": "001_f004188.jpg",
+   "video": "001",
+   "sourceFrame": 4188,
+   "position": [
+    -15.76213513794066,
+    7.138326794679547,
+    -15.678599590327533
+   ],
+   "e57Quaternion": [
+    -0.011315801584960124,
+    -0.005235055114600827,
+    0.1119537685863025,
+    0.9936351948938612
+   ],
+   "sha256": "933b82309d31340dbfa7629f8e27e58b7e27821879475cbb8177d1696f5049a0",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.8901702471331605,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "4a0ce7a6a70b4589ca00afa1253acc152e15317229f54cfbe18212d26808cd53"
+  },
+  {
+   "id": "001_f004200",
+   "file": "001_f004200.jpg",
+   "video": "001",
+   "sourceFrame": 4200,
+   "position": [
+    -15.795600164373145,
+    6.9925493737176625,
+    -15.420327220230307
+   ],
+   "e57Quaternion": [
+    -0.03536411106543181,
+    -0.003343764405970026,
+    0.09704134420093045,
+    0.9946462569194265
+   ],
+   "sha256": "d8a538f80f1a1aff1332e394ee7a9e08fa6e913b88e0b97ee67e1caa34ca5de7",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.7443928261712758,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "591aa86637179c0993b149d93cd1b2a772860f04b6a008fb98c9bd26140704e0"
+  },
+  {
+   "id": "001_f004212",
+   "file": "001_f004212.jpg",
+   "video": "001",
+   "sourceFrame": 4212,
+   "position": [
+    -15.873085068783473,
+    6.9698942808391955,
+    -15.120509115274292
+   ],
+   "e57Quaternion": [
+    -0.006459365541931825,
+    -0.0017755709045182552,
+    0.09451333165395225,
+    0.9955010567972437
+   ],
+   "sha256": "ea40b0c2b66e2ce9353df2ed0e25fa85731189fd2a685ebb919e2af48cec4ab1",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.7217377332928088,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "88b30552cccca8e5adca999aecfeb65c0589003d3017dda92c94465c58f6c195"
+  },
+  {
+   "id": "001_f004224",
+   "file": "001_f004224.jpg",
+   "video": "001",
+   "sourceFrame": 4224,
+   "position": [
+    -15.99854166526083,
+    6.980375563327057,
+    -14.8214634115641
+   ],
+   "e57Quaternion": [
+    0.0010437421350434578,
+    -0.000693586955711688,
+    0.0837452900943102,
+    0.9964864052893598
+   ],
+   "sha256": "cef81c4a10e5171fe36ea8078f9a55e88847df8ed1ed140521aaf07e316e0509",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.7322190157806707,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "a20ef07e6fd99adc79a769c600916727ec52e087ed1c49c0c41ba38617248ecd"
+  },
+  {
+   "id": "001_f004236",
+   "file": "001_f004236.jpg",
+   "video": "001",
+   "sourceFrame": 4236,
+   "position": [
+    -16.094454226049354,
+    6.988884017087628,
+    -14.541737402282
+   ],
+   "e57Quaternion": [
+    0.024293325795317077,
+    0.0035157175474483065,
+    0.06497913900493128,
+    0.9975846758777458
+   ],
+   "sha256": "bfdf5390cc9b37a58ffeff0391b7e108f773bc11ea8385138c2458038efb5fe9",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.7407274695412411,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "0c643c101a4d3741e1b0ecc433ffacf6f83586b819e68cd7fa975b175985bf94"
+  },
+  {
+   "id": "001_f004248",
+   "file": "001_f004248.jpg",
+   "video": "001",
+   "sourceFrame": 4248,
+   "position": [
+    -16.161627339293798,
+    6.992546786927311,
+    -14.309746968133673
+   ],
+   "e57Quaternion": [
+    0.02249908537824208,
+    0.03179688012219112,
+    0.013242153046779462,
+    0.9991533390597878
+   ],
+   "sha256": "ba225015c3b61052e796465454d516b9f099f66398f68a4b05029b4ca097e033",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.770767450394649,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "5883019824e38bbea4e8e381bc5136ce8433e05b61502f2d4b90c629b0b2d70b"
+  },
+  {
+   "id": "001_f004260",
+   "file": "001_f004260.jpg",
+   "video": "001",
+   "sourceFrame": 4260,
+   "position": [
+    -16.250260599932574,
+    6.876658517117304,
+    -14.139959948377506
+   ],
+   "e57Quaternion": [
+    -0.014673636398436682,
+    0.034927017871384844,
+    0.010390539345177979,
+    0.9992281143510598
+   ],
+   "sha256": "45ef7b7aa7b68ba2ce4dfa0557b09f1e7d0c8823d849046c4c66d2eb7be9dd44",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.6831595156131955,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "e8d3fd2156a24b9a7b424b4b9df544e27d4ac79633b422989104cc1c62516a69"
+  },
+  {
+   "id": "001_f004272",
+   "file": "001_f004272.jpg",
+   "video": "001",
+   "sourceFrame": 4272,
+   "position": [
+    -16.329071879896027,
+    6.827940000836163,
+    -13.94179747172137
+   ],
+   "e57Quaternion": [
+    -0.009107916629371314,
+    0.05275739947558933,
+    0.032818254222583894,
+    0.998026384844122
+   ],
+   "sha256": "bf2115493f5d3244ad71ec5144f843e88c36c6efc9340cdfd06059e9571af0db",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.6674476522432817,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "8ad5440d336dbfa431abc95ab762208c19ac689e461f4688568bd52c827b4d4f"
+  },
+  {
+   "id": "001_f004284",
+   "file": "001_f004284.jpg",
+   "video": "001",
+   "sourceFrame": 4284,
+   "position": [
+    -16.437349025631818,
+    6.690028739087803,
+    -13.721095835438792
+   ],
+   "e57Quaternion": [
+    -0.0028616250191499954,
+    0.0012340516808564865,
+    0.07694416987602462,
+    0.9970305326020805
+   ],
+   "sha256": "b267661b8be2b192e0521a19c4e5eaa2e6e5c7e1d66804be6c2d581c0944437c",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5662972466804224,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "6d0dfefeb8acb084f785b51b4503070aaad0e75dd840c7d5f7c70d4f11e3c624"
+  },
+  {
+   "id": "001_f004296",
+   "file": "001_f004296.jpg",
+   "video": "001",
+   "sourceFrame": 4296,
+   "position": [
+    -16.54284448927165,
+    6.603440453514065,
+    -13.517586784711023
+   ],
+   "e57Quaternion": [
+    -0.040619105963669695,
+    0.015905103876923093,
+    0.10205230047252595,
+    0.993822138951252
+   ],
+   "sha256": "ea7aeb57a3aa3cf5e5204c02db946bca9baaa66a3632ad97891a4d880b1a3805",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5136061585731895,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "9fe20c8021260465a038673427c973cfc5d083b810e0a54fa5cd103cd1730e4b"
+  },
+  {
+   "id": "001_f004308",
+   "file": "001_f004308.jpg",
+   "video": "001",
+   "sourceFrame": 4308,
+   "position": [
+    -16.697259230940656,
+    6.539122534293313,
+    -13.225295138484462
+   ],
+   "e57Quaternion": [
+    -0.05299068751477758,
+    0.0048084740734421726,
+    0.11572046642665818,
+    0.9918556544496749
+   ],
+   "sha256": "d70d68200874058bb8fbf12f8ce69513c7f919c3bde3477ddd83f9bb15458a25",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.497973384384169,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "a7d535ee5cc99cc76492e9dfbac3e618c29a91f311481f1a9bbbcf9917dd384f"
+  },
+  {
+   "id": "001_f004320",
+   "file": "001_f004320.jpg",
+   "video": "001",
+   "sourceFrame": 4320,
+   "position": [
+    -16.806860466159737,
+    6.525390236458509,
+    -12.885415340937563
+   ],
+   "e57Quaternion": [
+    -0.055576104706515056,
+    -0.010697638960142128,
+    0.09498843400601922,
+    0.9938682279414174
+   ],
+   "sha256": "a5380e6f9264b46953e402801095ed9cbf76dcbd2f113b6be82e8336f7470421",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.5408526847614485,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "83b626900b3fdb872346f9446c66f26145c2ee6e38c68f952691fc481fe3d28d"
+  },
+  {
+   "id": "001_f004332",
+   "file": "001_f004332.jpg",
+   "video": "001",
+   "sourceFrame": 4332,
+   "position": [
+    -16.92726026853282,
+    6.516545479070727,
+    -12.575385827907173
+   ],
+   "e57Quaternion": [
+    -0.045879381313537006,
+    -0.00823201697087966,
+    0.0694168325727616,
+    0.996498178434082
+   ],
+   "sha256": "252358b3f0f9e7688371dffe85afb2a7fc4d4b71e6bd3659bf9b69d53f84446f",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.583647555125129,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "bc89dc7bd5d128375952d858f0fcbd81553ab0f259bc0d82a3c09f4d38975725"
+  },
+  {
+   "id": "001_f004344",
+   "file": "001_f004344.jpg",
+   "video": "001",
+   "sourceFrame": 4344,
+   "position": [
+    -17.089173067771974,
+    6.514019604947751,
+    -12.238353929023443
+   ],
+   "e57Quaternion": [
+    -0.0319436597366668,
+    0.014692055248708088,
+    0.061709789826416866,
+    0.9974746352438124
+   ],
+   "sha256": "b238b70566865064564f071a1935bc04b293844996fc9461a39f24872ff68777",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.6372589229976215,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "b2b5eeab7e92a24389308f6ce465b61dd1c0b1e65b951e682e521cf345d611b4"
+  },
+  {
+   "id": "001_f004356",
+   "file": "001_f004356.jpg",
+   "video": "001",
+   "sourceFrame": 4356,
+   "position": [
+    -17.209628506701936,
+    6.489927640071047,
+    -11.901637080529522
+   ],
+   "e57Quaternion": [
+    -0.023132173146377274,
+    0.01119413107624518,
+    0.06537451002036694,
+    0.9975298328544219
+   ],
+   "sha256": "8bccd3240a8e0e71e4a05fd46e69149df7893cedc68679476dd9bbe5a1063b0d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.6692517241933897,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "9b0d776044db7f757f5a86bbd2852f545838e6202860058ed88e45959ae552ad"
+  },
+  {
+   "id": "001_f004368",
+   "file": "001_f004368.jpg",
+   "video": "001",
+   "sourceFrame": 4368,
+   "position": [
+    -17.343615043640078,
+    6.4998133895702574,
+    -11.590844653894703
+   ],
+   "e57Quaternion": [
+    -0.018690825750483402,
+    0.011653778369542183,
+    0.04805182880656759,
+    0.9986019548502912
+   ],
+   "sha256": "e92c84d6bb87c571cda5cfed5d87bab296d166f6a5bff276e39fa0dc3725d603",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "L1",
+   "cameraAboveBimFloor": 1.7309041750705507,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "ed5c39d0375d8804e824e752863fd9c1b55e70296c43d3ed82ca8756230309bb"
+  },
+  {
+   "id": "001_f004380",
+   "file": "001_f004380.jpg",
+   "video": "001",
+   "sourceFrame": 4380,
+   "position": [
+    -17.555379356846927,
+    6.4672357691052405,
+    -11.267279797398107
+   ],
+   "e57Quaternion": [
+    -0.020579053224061616,
+    -0.00880008759302298,
+    0.03398166237872548,
+    0.9991718108757546
+   ],
+   "sha256": "0f3672e4fd67610888939a68916d7fe285d844951bcc92acd5497228959c94ab",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.7522206777153615,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "b02abd939db8b2c5e5c5ecd4ef3a564dafdc230d6d4eb1471a6957a26998c5ad"
+  },
+  {
+   "id": "001_f004392",
+   "file": "001_f004392.jpg",
+   "video": "001",
+   "sourceFrame": 4392,
+   "position": [
+    -17.707724311968818,
+    6.461287186702078,
+    -10.933160861247252
+   ],
+   "e57Quaternion": [
+    0.005237920787058655,
+    -0.029578800613722204,
+    0.08028558642377964,
+    0.9963191674120658
+   ],
+   "sha256": "c823007719bcb3ace8f7844644b0eaacd19e8e0b610d7ac425f2af261be70501",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8019241437862208,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "13483bd2d97e51617821a9d9f6d9948722e0f62b28d7d305dd0216216c3e3ac7"
+  },
+  {
+   "id": "001_f004404",
+   "file": "001_f004404.jpg",
+   "video": "001",
+   "sourceFrame": 4404,
+   "position": [
+    -17.827398239319315,
+    6.468147173164575,
+    -10.61974329041294
+   ],
+   "e57Quaternion": [
+    0.007999294356567122,
+    -0.010635086084983762,
+    0.06109397412527144,
+    0.9980433019460342
+   ],
+   "sha256": "69499b23d2bd27321817dc76d21bdcfdc7952e2152791f613a8468885f9d03e3",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8609880850608045,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "e59b6141b6af87b0b282878dcf2e32177b343992f6eed762035bc430578aa4e6"
+  },
+  {
+   "id": "001_f004416",
+   "file": "001_f004416.jpg",
+   "video": "001",
+   "sourceFrame": 4416,
+   "position": [
+    -18.012588032637428,
+    6.442027667890184,
+    -10.349194566649299
+   ],
+   "e57Quaternion": [
+    0.025856491504521212,
+    -0.0222133957134756,
+    0.03341877133142854,
+    0.9988599464492762
+   ],
+   "sha256": "b06e823852d70199ab3e0283d7086ec8c9a62b413733d5418ca4267d58ffb542",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8799321456618925,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "51ca5178913ea50c3ade4b0f50065746377b7ae0277e73865f6f3991d1967be6"
+  },
+  {
+   "id": "001_f004428",
+   "file": "001_f004428.jpg",
+   "video": "001",
+   "sourceFrame": 4428,
+   "position": [
+    -18.183481552747587,
+    6.459076160604051,
+    -10.109407096716719
+   ],
+   "e57Quaternion": [
+    -0.010718494929821566,
+    -0.021676043456989955,
+    0.0520613758314998,
+    0.9983510786056283
+   ],
+   "sha256": "6ddf837e1e4843aea044337b4ea60c0035587cb419df6b9aacd56229e6e7fd03",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.936920499473982,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "c8159b127053563f68c199ac0ae9931e5d6d89ab501e09e3f033ba9f8007fc81"
+  },
+  {
+   "id": "001_f004440",
+   "file": "001_f004440.jpg",
+   "video": "001",
+   "sourceFrame": 4440,
+   "position": [
+    -18.300458236378066,
+    6.453203919217959,
+    -9.825369138008988
+   ],
+   "e57Quaternion": [
+    -0.019523462686965413,
+    -0.0014542487776769543,
+    0.05150464353707328,
+    0.9984808417087042
+   ],
+   "sha256": "9432228d00963e02849bc5078fabcb024276f1664f5c993c60a37e96631f6574",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.965033295438662,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "d8186d06bc5c14820eaf226e23c996032a613128e1e6fa98f212134bebf95961"
+  },
+  {
+   "id": "001_f004452",
+   "file": "001_f004452.jpg",
+   "video": "001",
+   "sourceFrame": 4452,
+   "position": [
+    -18.44464440223311,
+    6.453979556443961,
+    -9.567053813550904
+   ],
+   "e57Quaternion": [
+    0.014366739664231737,
+    -0.02002923702388163,
+    0.041735560655359466,
+    0.9988245939265034
+   ],
+   "sha256": "d8fece9280fca66afa52df2cdd321494a71fb77914ff4df80f9be94d574d6e6f",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9658089326646637,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "84b7b015282eb3bf4bf5783e4c1bc87f05bae76e3df03f86ca28b6f6d7f561b8"
+  },
+  {
+   "id": "001_f004464",
+   "file": "001_f004464.jpg",
+   "video": "001",
+   "sourceFrame": 4464,
+   "position": [
+    -18.621438629185292,
+    6.449680413683038,
+    -9.351121988112828
+   ],
+   "e57Quaternion": [
+    -0.009598428779526417,
+    -0.02075477119072377,
+    0.04879558860466287,
+    0.9985469944727237
+   ],
+   "sha256": "ddfc4994086b0708a2f62fbe635f84d790ce9a3a93a224216e83ed860fc6f1e7",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.961509789903741,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "5c0e20dd2dc552f1044ca700da3ad786d57c21930363a5836708e1ccf477900f"
+  },
+  {
+   "id": "001_f004476",
+   "file": "001_f004476.jpg",
+   "video": "001",
+   "sourceFrame": 4476,
+   "position": [
+    -18.75008653884843,
+    6.450266917444883,
+    -9.114366534034824
+   ],
+   "e57Quaternion": [
+    0.007021976169704735,
+    -0.02265565311854167,
+    0.07568650241329163,
+    0.9968495205320045
+   ],
+   "sha256": "1b5a365c3c81ed2b3f64769fafdbb691fd8efd083b1ebb7728aae50d36ad9cc1",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.962096293665586,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "a47b7ade2aad5a7f2aea0d59372a88aef782a0f39e0774d91d0efd6309b04862"
+  },
+  {
+   "id": "001_f004488",
+   "file": "001_f004488.jpg",
+   "video": "001",
+   "sourceFrame": 4488,
+   "position": [
+    -18.823479467729285,
+    6.453393550342227,
+    -8.856286389157848
+   ],
+   "e57Quaternion": [
+    0.041160953638108795,
+    -0.020040255340029674,
+    0.08737402613414436,
+    0.9951230796331767
+   ],
+   "sha256": "bb48f0252ec07387e33ff362c2914e622e626f2f68bd0b733c3c6a8c0f157eae",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9652229265629302,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "425d2ed3d2f8b031c782e6deec5bc91a381f5d825b8da0aa06ca8103bec8f1c0"
+  },
+  {
+   "id": "001_f004500",
+   "file": "001_f004500.jpg",
+   "video": "001",
+   "sourceFrame": 4500,
+   "position": [
+    -18.95471823880104,
+    6.440775907928125,
+    -8.663092565185197
+   ],
+   "e57Quaternion": [
+    0.025008472519372472,
+    -0.04348706986561209,
+    0.06820588054117602,
+    0.9964092577431997
+   ],
+   "sha256": "5af5b4e1c317f3b108b23f1a9218a44ec29b8f9d22b973fe7a29773c53527eb8",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9526052841488282,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "58b8f22e27eb341a1f4f1feb86927c0f7ee800b2afe7597cf4afcbe4f3657dbc"
+  },
+  {
+   "id": "001_f004512",
+   "file": "001_f004512.jpg",
+   "video": "001",
+   "sourceFrame": 4512,
+   "position": [
+    -19.1048285884041,
+    6.443100502973211,
+    -8.457766136015506
+   ],
+   "e57Quaternion": [
+    0.002211906389919309,
+    -0.0339381477804024,
+    0.08793566885724574,
+    0.9955453921032363
+   ],
+   "sha256": "db0c98f9191ff1b9843841df527518cd592bddc0b41b233c56283c25a31f6c7f",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.954929879193914,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "e7986bfa20fc11efd828afdac534d5eee3a7f74d646e96406665b40757c5d1ea"
+  },
+  {
+   "id": "001_f004524",
+   "file": "001_f004524.jpg",
+   "video": "001",
+   "sourceFrame": 4524,
+   "position": [
+    -19.212542209795124,
+    6.434892229488235,
+    -8.23002286819254
+   ],
+   "e57Quaternion": [
+    0.03511058317560678,
+    -0.02942338725205528,
+    0.08815922872545233,
+    0.9950524918928739
+   ],
+   "sha256": "2a60f9f7ad1ca27fda081a340ad69a5176980509d20764e3d5061857fdeaf9a6",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9467216057089383,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "665d20d74fb4c78fcae3bdbdbd553a08496762971c8a66c63d2f929cd7e4e33e"
+  },
+  {
+   "id": "001_f004536",
+   "file": "001_f004536.jpg",
+   "video": "001",
+   "sourceFrame": 4536,
+   "position": [
+    -19.29336827037989,
+    6.446544939121298,
+    -8.000867915028063
+   ],
+   "e57Quaternion": [
+    0.0566214933778532,
+    -0.002977386662136231,
+    0.04756265371726816,
+    0.9972577077304027
+   ],
+   "sha256": "852d9c57873845be450f358af120607787096c2abe7c33c88b9b42afe8323872",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9583743153420015,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "0b0bc536012e0680c0ea5c4e4cc1e7ea4f7a7cff6db6242663d644ea68bd65b0"
+  },
+  {
+   "id": "001_f004548",
+   "file": "001_f004548.jpg",
+   "video": "001",
+   "sourceFrame": 4548,
+   "position": [
+    -19.442145443886098,
+    6.452931697182911,
+    -7.842561147721467
+   ],
+   "e57Quaternion": [
+    0.01985544961486263,
+    -0.03476494664145379,
+    -0.048984966752558826,
+    0.9979968099337088
+   ],
+   "sha256": "949a5f9fd7f0b77794577925fe983e162a1f3f6147965f818d293e1b20f3d3db",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.964761073403614,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "4f3a08a409951f17437e2f44c19495e180cfc08160125bc8b54818a5f01e0c0c"
+  },
+  {
+   "id": "001_f004560",
+   "file": "001_f004560.jpg",
+   "video": "001",
+   "sourceFrame": 4560,
+   "position": [
+    -19.593641713673417,
+    6.460249087441049,
+    -7.662731167503001
+   ],
+   "e57Quaternion": [
+    0.01877883141163225,
+    -0.03386477257224136,
+    -0.08638204962319196,
+    0.995509253684937
+   ],
+   "sha256": "77eb9e7472dd5e13fd7ecce7f237b24ae2f0bc6fa562d36b6c573d886a2f8d38",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9720784636617523,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "3526c535429940a4dd87e5b43933cf32ee63c256ae4471b34dd17857555f3198"
+  },
+  {
+   "id": "001_f004572",
+   "file": "001_f004572.jpg",
+   "video": "001",
+   "sourceFrame": 4572,
+   "position": [
+    -19.69982926103901,
+    6.4589915981897255,
+    -7.511918658913939
+   ],
+   "e57Quaternion": [
+    0.012200912813085331,
+    -0.01279740798259369,
+    -0.09868135715357997,
+    0.9949619861209684
+   ],
+   "sha256": "0236a006081101a443724f33589945c927b4f24749ae6f1ad765dc05db9d430d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9708209744104286,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "0363b4e85e8877ffd3d3196378b85ed78032d00a93b466d94c8dbc7fda58e430"
+  },
+  {
+   "id": "001_f004584",
+   "file": "001_f004584.jpg",
+   "video": "001",
+   "sourceFrame": 4584,
+   "position": [
+    -19.770217694210473,
+    6.453240047305894,
+    -7.35250903477524
+   ],
+   "e57Quaternion": [
+    0.015620416367371905,
+    0.03743887400058252,
+    0.14001513263801543,
+    0.9893179953576289
+   ],
+   "sha256": "6d67c65d34d5991d3de975e513790b5a4c792242b4801ac54512dcf8b8b5974f",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9650694235265975,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "b8aceda4c2c70d3ebfc4b87a14e1959ce381788c2e53b40e896470b4791aad51"
+  },
+  {
+   "id": "001_f004596",
+   "file": "001_f004596.jpg",
+   "video": "001",
+   "sourceFrame": 4596,
+   "position": [
+    -19.857331139949295,
+    6.420377717826559,
+    -7.267130726569263
+   ],
+   "e57Quaternion": [
+    -0.012925202804511128,
+    0.03202002993269698,
+    0.13665080810369223,
+    0.9900172793745468
+   ],
+   "sha256": "e80b2039b86c8f3a2b50d26aed3f9f132f897a4b246132ba2d87b6d7203d826c",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9322070940472624,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "0415ef918f0ab7863a8424bacab3c04d6487da86772fd2f36ae95548bc995be7"
+  },
+  {
+   "id": "001_f004608",
+   "file": "001_f004608.jpg",
+   "video": "001",
+   "sourceFrame": 4608,
+   "position": [
+    -19.989805772028873,
+    6.395339711453813,
+    -7.206434282837161
+   ],
+   "e57Quaternion": [
+    -0.0024431451945772465,
+    0.015177191101652254,
+    0.11335407061371906,
+    0.9934357244367258
+   ],
+   "sha256": "60ef8f1fafc7951da9c72727ec8ab50e5b8fb78ecb30adabf9ec12daace329f3",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.9071690876745162,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "fe29b7609c1af92780156e87d3a9b194d22266d8f932e84322ca2083123567e4"
+  },
+  {
+   "id": "001_f004620",
+   "file": "001_f004620.jpg",
+   "video": "001",
+   "sourceFrame": 4620,
+   "position": [
+    -20.150021781137784,
+    6.380736316700147,
+    -7.160962312093209
+   ],
+   "e57Quaternion": [
+    0.022144904194990687,
+    0.02101613967355561,
+    0.06347690895502826,
+    0.9975162189763791
+   ],
+   "sha256": "b32af7b7e5587c61757144333eae902f6ab7829b09fdd021ec759c2cf062c09d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8925656929208499,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "19cef47b535b082c53c46f3237152d139974e7b598048063398f75bc74c00e52"
+  },
+  {
+   "id": "001_f004632",
+   "file": "001_f004632.jpg",
+   "video": "001",
+   "sourceFrame": 4632,
+   "position": [
+    -20.251469589086035,
+    6.370790733405496,
+    -7.1343499754950805
+   ],
+   "e57Quaternion": [
+    0.03686298923919043,
+    0.014934032091740128,
+    0.011606554347839299,
+    0.9991413226395979
+   ],
+   "sha256": "d3dcc7c7efeb409548bb87afdd006afe54fca7eda532821309a0bc4084707f5d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.882620109626199,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "f25ab85fd8a02f1f5e9b413f250f95b66eb560c759d0905d23770fb79a489342"
+  },
+  {
+   "id": "001_f004644",
+   "file": "001_f004644.jpg",
+   "video": "001",
+   "sourceFrame": 4644,
+   "position": [
+    -20.310525934577914,
+    6.371330617445816,
+    -7.085175574422555
+   ],
+   "e57Quaternion": [
+    0.03028485899766617,
+    0.02602613320216703,
+    -0.003484803013725427,
+    0.9991963389914867
+   ],
+   "sha256": "5f88a1a6ffea1d47cf09bbba711afdbd704c3bea17eed640cda0853ae77aa7cd",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8831599936665189,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "6a519cd226e84d9bafc549ca38fe9dff9dc5b659bd53b9842c9bf254f6289173"
+  },
+  {
+   "id": "001_f004656",
+   "file": "001_f004656.jpg",
+   "video": "001",
+   "sourceFrame": 4656,
+   "position": [
+    -20.39853953261576,
+    6.37316399148768,
+    -6.986189269419248
+   ],
+   "e57Quaternion": [
+    0.03732652014909899,
+    0.00919505415902972,
+    -0.01805562349153175,
+    0.9990976810767321
+   ],
+   "sha256": "ef3075674e61f3e9af0156aab23943efc4c9b575e9e4cd4a0efe76431086a866",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8849933677083834,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "fbdef10e2d80267861ca4b5762691fd98a2b414d81b2d8338c35a9720f73eaab"
+  },
+  {
+   "id": "001_f004668",
+   "file": "001_f004668.jpg",
+   "video": "001",
+   "sourceFrame": 4668,
+   "position": [
+    -20.452187571534985,
+    6.372940643283786,
+    -6.930199675714719
+   ],
+   "e57Quaternion": [
+    0.030828912895466028,
+    0.0034253179697863365,
+    -0.033693629347823904,
+    0.9989507418626111
+   ],
+   "sha256": "1b7d4a05cf94318323832bf26e387e653d4631d9fac6c20b62f9425c8a710cfb",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8847700195044892,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "eab4b9bc7bbca3bee5e5f0ea9bd9b9859bab63be4afa9a714615628d912d96da"
+  },
+  {
+   "id": "001_f004680",
+   "file": "001_f004680.jpg",
+   "video": "001",
+   "sourceFrame": 4680,
+   "position": [
+    -20.487621903676345,
+    6.365002819389177,
+    -6.889756750758257
+   ],
+   "e57Quaternion": [
+    0.04423188098389597,
+    -0.004598804926366156,
+    -0.04579326017888808,
+    0.9979606049439348
+   ],
+   "sha256": "cca8b9f811edf163073d1114c6d013c57890178f0c8e44353f18a2b6163c38a9",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8768321956098797,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "0d13491affeee712aa8d2d6fc3df4ce5222cce327e3d9c8079b70e339bf0ab24"
+  },
+  {
+   "id": "001_f004692",
+   "file": "001_f004692.jpg",
+   "video": "001",
+   "sourceFrame": 4692,
+   "position": [
+    -20.499004571358455,
+    6.364195047265948,
+    -6.892929099704996
+   ],
+   "e57Quaternion": [
+    0.03687889983212516,
+    0.0058029578791310476,
+    -0.05420978566055606,
+    0.9978314344445467
+   ],
+   "sha256": "fcd559834c9ddaeddcca881d091e46bceab8daa6ebade28bc206c07c79870915",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8760244234866512,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "d39bd4538f9241ddbb609568c23e35776ca4ea484d70e73ac06da395041a427c"
+  },
+  {
+   "id": "001_f004704",
+   "file": "001_f004704.jpg",
+   "video": "001",
+   "sourceFrame": 4704,
+   "position": [
+    -20.516706102603862,
+    6.356675346504511,
+    -6.880534249469015
+   ],
+   "e57Quaternion": [
+    0.02318382728769184,
+    0.00775272625236723,
+    -0.05981382290543318,
+    0.9979101722987835
+   ],
+   "sha256": "d1846f417d0af2e24692b3923d7777dd54acbf91914c1d8090c93cf89f07ec14",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8685047227252145,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "2062d79385448c42a4b9b34b24f994f7038271cc9e76fbf9a1249805ef396198"
+  },
+  {
+   "id": "001_f004716",
+   "file": "001_f004716.jpg",
+   "video": "001",
+   "sourceFrame": 4716,
+   "position": [
+    -20.595825870058615,
+    6.342959175333296,
+    -6.848780275634404
+   ],
+   "e57Quaternion": [
+    0.034112876307592244,
+    -0.020925334456639074,
+    -0.05082212122156513,
+    0.9979055837314678
+   ],
+   "sha256": "b7fe6c8e7861b1841966b8aca9e9f82c93c2e8509eff5aa6545638f40b5332e9",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.854788551553999,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "920e86272a43d457b66f7ed094235388ddfebbe2bb2eec29c8b1a97e954f0383"
+  },
+  {
+   "id": "001_f004728",
+   "file": "001_f004728.jpg",
+   "video": "001",
+   "sourceFrame": 4728,
+   "position": [
+    -20.72286389294496,
+    6.335701521083299,
+    -6.862745175358525
+   ],
+   "e57Quaternion": [
+    0.01595721193178623,
+    -0.017315614585347267,
+    -0.04449946031127081,
+    0.9987318633701948
+   ],
+   "sha256": "77b0875ea317164b710ce1aa0ccff8ec6b270f9a3ce4d6098c9728abe4ad83b1",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8475308973040026,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "384dad2fc7ba776d00fc6518a629c933cb84b69098ca61b751e37aa855e4e422"
+  },
+  {
+   "id": "001_f004740",
+   "file": "001_f004740.jpg",
+   "video": "001",
+   "sourceFrame": 4740,
+   "position": [
+    -20.87095551460352,
+    6.347249482700684,
+    -6.880141651090988
+   ],
+   "e57Quaternion": [
+    0.024894610680868713,
+    0.008624305748733968,
+    -0.06867052790068884,
+    0.9972914510348723
+   ],
+   "sha256": "af76a4952de6eab2db4a517829e6bb75305f9c3e1dce81f910ad184f2e5242d4",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8590788589213867,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "36baf7cc4fdf4a8f5c2f975d7854d7d0b01dcd41ee62d7a980189b5e81c6180a"
+  },
+  {
+   "id": "001_f004752",
+   "file": "001_f004752.jpg",
+   "video": "001",
+   "sourceFrame": 4752,
+   "position": [
+    -21.01480182614904,
+    6.336385646233049,
+    -6.875653516197272
+   ],
+   "e57Quaternion": [
+    0.0254852799732132,
+    0.004308257976213983,
+    -0.08164855992217426,
+    0.996325976817092
+   ],
+   "sha256": "8bc65375343052fa4bacf429cb3f0f210062d7fa8f0abd836ccc801b429a8db2",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8482150224537524,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "14ab1602537a20c057700864688305d5ebedf46134ffa56604709b534e71d29d"
+  },
+  {
+   "id": "001_f004764",
+   "file": "001_f004764.jpg",
+   "video": "001",
+   "sourceFrame": 4764,
+   "position": [
+    -21.171064796435683,
+    6.339054989547639,
+    -6.8269464675473275
+   ],
+   "e57Quaternion": [
+    0.021411161313454143,
+    0.021945995613647486,
+    -0.10599050906409521,
+    0.993894334140239
+   ],
+   "sha256": "f7c37bde7848c823ed47db2be070926b1671f581b30a8b38d9d358906830c37d",
+   "dimensions": [
+    4096,
+    2048
+   ],
+   "level": "stairs",
+   "cameraAboveBimFloor": 1.8508843657683425,
+   "sfmModel": 0,
+   "neighbors": [],
+   "originalSha256": "14b38cb042bc73f9de441762df5d6a05ba96ad8394ec991c164cac20cffac9bc"
+  }
+ ],
+ "published": {
+  "site": "see README.md of this site",
+  "encoding": "JPEG quality 80, 4096x2048; mobile/ copies 2048x1024, quality 80",
+  "hashes": "stations[].sha256 = published 4096x2048 file; stations[].originalSha256 = source frame before re-encoding",
+  "builder": "work/public-photos/build_photo_sites.py"
+ }
+}
